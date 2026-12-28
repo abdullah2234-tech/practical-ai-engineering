@@ -1,0 +1,30 @@
+{
+  "project": "labels",
+  "jobs": [
+    {
+      "name": "label",
+      "request": "uppercase letters only",
+      "input": "text",
+      "output": "text",
+      "needs": [],
+      "examples": [
+        [
+          "a7B",
+          "AB"
+        ]
+      ],
+      "review": [
+        [
+          " x-y ",
+          "XY"
+        ]
+      ],
+      "audit": [
+        [
+          "321",
+          ""
+        ]
+      ]
+    }
+  ]
+}
