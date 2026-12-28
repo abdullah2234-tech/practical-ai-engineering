@@ -1,0 +1,3652 @@
+[
+ {
+  "day": 1,
+  "lesson": "A program you can read",
+  "task": "Predict",
+  "instructions": "A program is a list of instructions. Python starts at the top of this file and runs one line at a time. A string is text between matching quotes. A function is a named action. The function print takes the values between its parentheses and writes them on the screen.",
+  "path": "examples/01_example.py",
+  "key": "examples/01_example.py",
+  "result": "Help desk\nOpen 3",
+  "page": "book/ch01.md | Workshop 01 | PDF page 16"
+ },
+ {
+  "day": 2,
+  "lesson": "A program you can read",
+  "task": "Explain",
+  "instructions": "The first line is a comment. Python ignores everything after the # here. The next line sends one string to print. The last line sends two values. The comma separates them and print puts a space between them. The digit 3 has no quotes because it is a number.",
+  "path": "examples/01_example.py",
+  "key": "examples/01_example.py",
+  "result": "Help desk\nOpen 3",
+  "page": "book/ch01.md | Workshop 01 | PDF page 16"
+ },
+ {
+  "day": 3,
+  "lesson": "A program you can read",
+  "task": "Change",
+  "instructions": "Print Closed instead of Open. Keep the count.",
+  "path": "examples/01_example.py",
+  "key": "solutions/01_changed.py",
+  "result": "Help desk\nClosed 3",
+  "page": "book/ch01.md | Workshop 01 | PDF page 17"
+ },
+ {
+  "day": 4,
+  "lesson": "A program you can read",
+  "task": "Build",
+  "instructions": "Write a sign for a repair shop. Put Repairs on one line and Desk 7 on the next. Use a separate number for the desk.",
+  "path": "examples/01_example.py",
+  "key": "solutions/01_answer.py",
+  "result": "Repairs\nDesk 7",
+  "page": "book/ch01.md | Workshop 01 | PDF page 17"
+ },
+ {
+  "day": 5,
+  "lesson": "A program you can read",
+  "task": "Repair",
+  "instructions": "The notice needs a space between Desk and 2.",
+  "path": "debug/01_broken.py",
+  "key": "solutions/01_fixed.py",
+  "result": "Desk 2",
+  "page": "book/ch01.md | Workshop 01 | PDF page 17"
+ },
+ {
+  "day": 6,
+  "lesson": "Variables give values names",
+  "task": "Predict",
+  "instructions": "Imagine a tray holding three jobs. You want to remember the count and use it twice. A variable is a name that refers to a value. An assignment uses one equals sign. Python first works out the right side, then makes the name on the left refer to the result.",
+  "path": "examples/02_example.py",
+  "key": "examples/02_example.py",
+  "result": "3 5",
+  "page": "book/ch01.md | Workshop 02 | PDF page 19"
+ },
+ {
+  "day": 7,
+  "lesson": "Variables give values names",
+  "task": "Explain",
+  "instructions": "After line two both names refer to 3. Line three reads the current 3, adds 2 and binds jobs to 5. It never assigns a new value to old. Read this as an instruction in time. As a mathematical claim that a number equals itself plus two it would make no sense.",
+  "path": "examples/02_example.py",
+  "key": "examples/02_example.py",
+  "result": "3 5",
+  "page": "book/ch01.md | Workshop 02 | PDF page 19"
+ },
+ {
+  "day": 8,
+  "lesson": "Variables give values names",
+  "task": "Change",
+  "instructions": "Start with seven jobs. What changes in both columns?",
+  "path": "examples/02_example.py",
+  "key": "solutions/02_changed.py",
+  "result": "7 9",
+  "page": "book/ch01.md | Workshop 02 | PDF page 20"
+ },
+ {
+  "day": 9,
+  "lesson": "Variables give values names",
+  "task": "Build",
+  "instructions": "A team has 12 tickets. It closes 5 and receives 2. Keep the starting count. Print the start, the final count and the net change.",
+  "path": "examples/02_example.py",
+  "key": "solutions/02_answer.py",
+  "result": "12 9 -3",
+  "page": "book/ch01.md | Workshop 02 | PDF page 20"
+ },
+ {
+  "day": 10,
+  "lesson": "Variables give values names",
+  "task": "Repair",
+  "instructions": "Opening balance should stay at ten after three jobs close.",
+  "path": "debug/02_broken.py",
+  "key": "solutions/02_fixed.py",
+  "result": "10 7",
+  "page": "book/ch01.md | Workshop 02 | PDF page 20"
+ },
+ {
+  "day": 11,
+  "lesson": "Text, numbers and truth",
+  "task": "Predict",
+  "instructions": "A type describes what you can do with a value. An int counts whole items. A float can represent a fraction with limited precision. A str holds text. A bool holds True or False. A printed 4 gives you little evidence about its type. Ask Python with type when an operation surprises you.",
+  "path": "examples/03_example.py",
+  "key": "examples/03_example.py",
+  "result": "44 8\nfloat True",
+  "page": "book/ch01.md | Workshop 03 | PDF page 22"
+ },
+ {
+  "day": 12,
+  "lesson": "Text, numbers and truth",
+  "task": "Explain",
+  "instructions": "The same plus sign joins strings and adds numbers. The greater-than sign asks a question and returns a Boolean value. The last print also reads the name of a type. The double underscores are part of that attribute's spelling.",
+  "path": "examples/03_example.py",
+  "key": "examples/03_example.py",
+  "result": "44 8\nfloat True",
+  "page": "book/ch01.md | Workshop 03 | PDF page 22"
+ },
+ {
+  "day": 13,
+  "lesson": "Text, numbers and truth",
+  "task": "Change",
+  "instructions": "Make the count two while leaving the code alone.",
+  "path": "examples/03_example.py",
+  "key": "solutions/03_changed.py",
+  "result": "44 4\nfloat False",
+  "page": "book/ch01.md | Workshop 03 | PDF page 23"
+ },
+ {
+  "day": 14,
+  "lesson": "Text, numbers and truth",
+  "task": "Build",
+  "instructions": "Keep the text ID 007 unchanged. Convert a second copy to a number using int, add one and print the original, the new number and whether it exceeds ten.",
+  "path": "examples/03_example.py",
+  "key": "solutions/03_answer.py",
+  "result": "007 8 False",
+  "page": "book/ch01.md | Workshop 03 | PDF page 23"
+ },
+ {
+  "day": 15,
+  "lesson": "Text, numbers and truth",
+  "task": "Repair",
+  "instructions": "A six-visit pass costs 12 coins at two coins per visit.",
+  "path": "debug/03_broken.py",
+  "key": "solutions/03_fixed.py",
+  "result": "12",
+  "page": "book/ch01.md | Workshop 03 | PDF page 23"
+ },
+ {
+  "day": 16,
+  "lesson": "Reading a reply",
+  "task": "Predict",
+  "instructions": "A terminal can wait for a person to type. The input function shows a prompt, reads one line and returns a string without the final Enter key. Convert only after you know what the answer means. Run the file yourself and enter 6 for the recorded example.",
+  "path": "examples/04_example.py",
+  "key": "examples/04_example.py",
+  "result": "Hours? 6\nMinutes 360",
+  "page": "book/ch01.md | Workshop 04 | PDF page 25"
+ },
+ {
+  "day": 17,
+  "lesson": "Reading a reply",
+  "task": "Explain",
+  "instructions": "At the prompt the program pauses. The text 6 becomes a whole number in line two. Multiplication then makes 360. Multiplying the original string by 60 would repeat the character sixty times. The result panel shows the prompt and the sample answer together.",
+  "path": "examples/04_example.py",
+  "key": "examples/04_example.py",
+  "result": "Hours? 6\nMinutes 360",
+  "page": "book/ch01.md | Workshop 04 | PDF page 25"
+ },
+ {
+  "day": 18,
+  "lesson": "Reading a reply",
+  "task": "Change",
+  "instructions": "Allow half hours by replacing int with float. Try 1.5 in the terminal as a second test.",
+  "path": "examples/04_example.py",
+  "key": "solutions/04_changed.py",
+  "result": "Hours? 6\nMinutes 360.0",
+  "page": "book/ch01.md | Workshop 04 | PDF page 26"
+ },
+ {
+  "day": 19,
+  "lesson": "Reading a reply",
+  "task": "Build",
+  "instructions": "Ask for a count of files. Print how many pages they contain if each file has four pages. Test with six files and with zero.",
+  "path": "examples/04_example.py",
+  "key": "solutions/04_answer.py",
+  "result": "Files? 6\nPages 24",
+  "page": "book/ch01.md | Workshop 04 | PDF page 26"
+ },
+ {
+  "day": 20,
+  "lesson": "Reading a reply",
+  "task": "Repair",
+  "instructions": "A numeric reply of 9 should be smaller than 12.",
+  "path": "debug/04_broken.py",
+  "key": "solutions/04_fixed.py",
+  "result": "True",
+  "page": "book/ch01.md | Workshop 04 | PDF page 26"
+ },
+ {
+  "day": 21,
+  "lesson": "Division and the last batch",
+  "task": "Predict",
+  "instructions": "Training often groups examples into batches. When 23 examples arrive in groups of five, you can count complete groups, ask how many are left, or divide into fractional units. Python gives a separate operation for each question. Start with positive sizes.",
+  "path": "examples/05_example.py",
+  "key": "examples/05_example.py",
+  "result": "4.6\n4 3\n5",
+  "page": "book/ch01.md | Workshop 05 | PDF page 30"
+ },
+ {
+  "day": 22,
+  "lesson": "Division and the last batch",
+  "task": "Explain",
+  "instructions": "A single slash gives 4.6. Floor division gives four complete batches. The remainder is three because 23 equals four times five plus three. Adding four before floor division gives the number of boxes needed when even one spare example needs another box.",
+  "path": "examples/05_example.py",
+  "key": "examples/05_example.py",
+  "result": "4.6\n4 3\n5",
+  "page": "book/ch01.md | Workshop 05 | PDF page 30"
+ },
+ {
+  "day": 23,
+  "lesson": "Division and the last batch",
+  "task": "Change",
+  "instructions": "Run the same calculation with exactly twenty rows. Check that no empty box appears.",
+  "path": "examples/05_example.py",
+  "key": "solutions/05_changed.py",
+  "result": "4.0\n4 0\n4",
+  "page": "book/ch01.md | Workshop 05 | PDF page 31"
+ },
+ {
+  "day": 24,
+  "lesson": "Division and the last batch",
+  "task": "Build",
+  "instructions": "You have 61 photographs and six slots on each sheet. Print the number of sheets and how many slots will be unused on the final sheet.",
+  "path": "examples/05_example.py",
+  "key": "solutions/05_answer.py",
+  "result": "11 5",
+  "page": "book/ch01.md | Workshop 05 | PDF page 31"
+ },
+ {
+  "day": 25,
+  "lesson": "Division and the last batch",
+  "task": "Repair",
+  "instructions": "Eight pages fit in exactly two groups of four.",
+  "path": "debug/05_broken.py",
+  "key": "solutions/05_fixed.py",
+  "result": "2",
+  "page": "book/ch01.md | Workshop 05 | PDF page 31"
+ },
+ {
+  "day": 26,
+  "lesson": "Strings have positions",
+  "task": "Predict",
+  "instructions": "A string keeps its characters in order. Python counts positions from zero. Square brackets select one position. A slice with a colon selects a range and stops just before its end. This convention lets adjacent slices meet without sharing a character.",
+  "path": "examples/06_example.py",
+  "key": "examples/06_example.py",
+  "result": "f 7\nfix 27",
+  "page": "book/ch01.md | Workshop 06 | PDF page 33"
+ },
+ {
+  "day": 27,
+  "lesson": "Strings have positions",
+  "task": "Explain",
+  "instructions": "strip returns a new string without outer whitespace. lower changes letter case. The first character is f and the last is 7. Position three holds the dash. The slices skip it. The original string remains available if a reviewer needs the exact spelling.",
+  "path": "examples/06_example.py",
+  "key": "examples/06_example.py",
+  "result": "f 7\nfix 27",
+  "page": "book/ch01.md | Workshop 06 | PDF page 33"
+ },
+ {
+  "day": 28,
+  "lesson": "Strings have positions",
+  "task": "Change",
+  "instructions": "Use Test-10 instead. Notice the broken split. Why does a fixed position fail?",
+  "path": "examples/06_example.py",
+  "key": "solutions/06_changed.py",
+  "result": "t 0\ntes -10",
+  "page": "book/ch01.md | Workshop 06 | PDF page 34"
+ },
+ {
+  "day": 29,
+  "lesson": "Strings have positions",
+  "task": "Build",
+  "instructions": "Handle a prefix of any length. Use partition on the first dash to get three parts. Print an uppercase category and keep the leading zeros in the ID.",
+  "path": "examples/06_example.py",
+  "key": "solutions/06_answer.py",
+  "result": "REVIEW 004",
+  "page": "book/ch01.md | Workshop 06 | PDF page 34"
+ },
+ {
+  "day": 30,
+  "lesson": "Strings have positions",
+  "task": "Repair",
+  "instructions": "The prefix of BUG-19 must contain all three letters.",
+  "path": "debug/06_broken.py",
+  "key": "solutions/06_fixed.py",
+  "result": "BUG",
+  "page": "book/ch01.md | Workshop 06 | PDF page 34"
+ },
+ {
+  "day": 31,
+  "lesson": "Choosing a route",
+  "task": "Predict",
+  "instructions": "A condition is an expression with a truth value. An if statement chooses a block when a test passes. Start the block with a colon and indent the lines inside it by four spaces. Python checks elif only when the earlier test failed. The final else catches everything left.",
+  "path": "examples/07_example.py",
+  "key": "examples/07_example.py",
+  "result": "soon",
+  "page": "book/ch01.md | Workshop 07 | PDF page 36"
+ },
+ {
+  "day": 32,
+  "lesson": "Choosing a route",
+  "task": "Explain",
+  "instructions": "Thirty fails the first test and meets the second exactly. The equals sign in >= includes the boundary. The final print lines up with if so every route reaches it. The first true test wins even if another test also looks correct.",
+  "path": "examples/07_example.py",
+  "key": "examples/07_example.py",
+  "result": "soon",
+  "page": "book/ch01.md | Workshop 07 | PDF page 36"
+ },
+ {
+  "day": 33,
+  "lesson": "Choosing a route",
+  "task": "Change",
+  "instructions": "Try sixty minutes and explain which branch runs first.",
+  "path": "examples/07_example.py",
+  "key": "solutions/07_changed.py",
+  "result": "late",
+  "page": "book/ch01.md | Workshop 07 | PDF page 37"
+ },
+ {
+  "day": 34,
+  "lesson": "Choosing a route",
+  "task": "Build",
+  "instructions": "A reviewer may publish only if tests pass and a person agrees. Use two Boolean names and print publish or wait. Start with passing tests and no approval.",
+  "path": "examples/07_example.py",
+  "key": "solutions/07_answer.py",
+  "result": "wait",
+  "page": "book/ch01.md | Workshop 07 | PDF page 37"
+ },
+ {
+  "day": 35,
+  "lesson": "Choosing a route",
+  "task": "Repair",
+  "instructions": "Exactly ten minutes counts as late.",
+  "path": "debug/07_broken.py",
+  "key": "solutions/07_fixed.py",
+  "result": "late",
+  "page": "book/ch01.md | Workshop 07 | PDF page 37"
+ },
+ {
+  "day": 36,
+  "lesson": "Repeating a calculation",
+  "task": "Predict",
+  "instructions": "A for loop takes one value at a time from a sequence. range makes a sequence of integers on demand. The stop value stays outside the range. An accumulator is a name that holds a running result from earlier trips through the loop.",
+  "path": "examples/08_example.py",
+  "key": "examples/08_example.py",
+  "result": "1 1\n2 3\n3 6\n4 10",
+  "page": "book/ch01.md | Workshop 08 | PDF page 39"
+ },
+ {
+  "day": 37,
+  "lesson": "Repeating a calculation",
+  "task": "Explain",
+  "instructions": "The loop visits 1, 2, 3 and 4. At the start of the third trip total is three. Adding three gives six. When the fourth trip ends, total holds ten. If you move the print left by four spaces you will see only the final pair.",
+  "path": "examples/08_example.py",
+  "key": "examples/08_example.py",
+  "result": "1 1\n2 3\n3 6\n4 10",
+  "page": "book/ch01.md | Workshop 08 | PDF page 39"
+ },
+ {
+  "day": 38,
+  "lesson": "Repeating a calculation",
+  "task": "Change",
+  "instructions": "Include day five. Change only the stop value.",
+  "path": "examples/08_example.py",
+  "key": "solutions/08_changed.py",
+  "result": "1 1\n2 3\n3 6\n4 10\n5 15",
+  "page": "book/ch01.md | Workshop 08 | PDF page 40"
+ },
+ {
+  "day": 39,
+  "lesson": "Repeating a calculation",
+  "task": "Build",
+  "instructions": "Count the total number of seats across four rows with 2, 4, 6 and 8 seats. Print one total after the loop. The third argument of range is the step.",
+  "path": "examples/08_example.py",
+  "key": "solutions/08_answer.py",
+  "result": "20",
+  "page": "book/ch01.md | Workshop 08 | PDF page 40"
+ },
+ {
+  "day": 40,
+  "lesson": "Repeating a calculation",
+  "task": "Repair",
+  "instructions": "A running total should include all three days.",
+  "path": "debug/08_broken.py",
+  "key": "solutions/08_fixed.py",
+  "result": "6",
+  "page": "book/ch01.md | Workshop 08 | PDF page 40"
+ },
+ {
+  "day": 41,
+  "lesson": "Stopping a loop",
+  "task": "Predict",
+  "instructions": "Use while when a condition decides whether to repeat. Python tests it before each pass. Identify what moves the program toward a stop. A retry limit is a useful second guard when the outside world might never supply the event you want.",
+  "path": "examples/09_example.py",
+  "key": "examples/09_example.py",
+  "result": "3 -2",
+  "page": "book/ch01.md | Workshop 09 | PDF page 42"
+ },
+ {
+  "day": 42,
+  "lesson": "Stopping a loop",
+  "task": "Explain",
+  "instructions": "The short form turns += 1 adds one and stores the result. The values of left after each trip are four, one and minus two. A negative final value tells us we asked for a larger last batch than we had available.",
+  "path": "examples/09_example.py",
+  "key": "examples/09_example.py",
+  "result": "3 -2",
+  "page": "book/ch01.md | Workshop 09 | PDF page 42"
+ },
+ {
+  "day": 43,
+  "lesson": "Stopping a loop",
+  "task": "Change",
+  "instructions": "Replace the subtraction with max(0, left - 3) to enforce a lower bound.",
+  "path": "examples/09_example.py",
+  "key": "solutions/09_changed.py",
+  "result": "3 0",
+  "page": "book/ch01.md | Workshop 09 | PDF page 43"
+ },
+ {
+  "day": 44,
+  "lesson": "Stopping a loop",
+  "task": "Build",
+  "instructions": "Start with ten tasks. Process up to three tasks a turn. Stop after two turns even if work remains. Print the number left and the turn count.",
+  "path": "examples/09_example.py",
+  "key": "solutions/09_answer.py",
+  "result": "4 2",
+  "page": "book/ch01.md | Workshop 09 | PDF page 43"
+ },
+ {
+  "day": 45,
+  "lesson": "Stopping a loop",
+  "task": "Repair",
+  "instructions": "No jobs should be processed when the queue starts empty.",
+  "path": "debug/09_broken.py",
+  "key": "solutions/09_fixed.py",
+  "result": "0",
+  "page": "book/ch01.md | Workshop 09 | PDF page 43"
+ },
+ {
+  "day": 46,
+  "lesson": "Lists hold a queue",
+  "task": "Predict",
+  "instructions": "A list keeps items in order and allows changes. Square brackets make a list. An index names a position. You can add a new job with append and remove a job with pop. A queue normally serves the oldest waiting job first.",
+  "path": "examples/10_example.py",
+  "key": "examples/10_example.py",
+  "result": "login ['print', 'save']",
+  "page": "book/ch02.md | Workshop 10 | PDF page 50"
+ },
+ {
+  "day": 47,
+  "lesson": "Lists hold a queue",
+  "task": "Explain",
+  "instructions": "append changes the list in place. pop does two jobs. It removes an item and gives that item back to you. Index zero selects login, so print moves to the front. For very long queues, look at collections.deque and popleft to avoid moving every remaining item.",
+  "path": "examples/10_example.py",
+  "key": "examples/10_example.py",
+  "result": "login ['print', 'save']",
+  "page": "book/ch02.md | Workshop 10 | PDF page 50"
+ },
+ {
+  "day": 48,
+  "lesson": "Lists hold a queue",
+  "task": "Change",
+  "instructions": "Remove the newest job by leaving the parentheses of pop empty.",
+  "path": "examples/10_example.py",
+  "key": "solutions/10_changed.py",
+  "result": "save ['login', 'print']",
+  "page": "book/ch02.md | Workshop 10 | PDF page 51"
+ },
+ {
+  "day": 49,
+  "lesson": "Lists hold a queue",
+  "task": "Build",
+  "instructions": "Keep a list of the three durations 8, 5 and 12. Add 7. Print the count, the total and the smallest time with len, sum and min.",
+  "path": "examples/10_example.py",
+  "key": "solutions/10_answer.py",
+  "result": "4 32 5",
+  "page": "book/ch02.md | Workshop 10 | PDF page 51"
+ },
+ {
+  "day": 50,
+  "lesson": "Lists hold a queue",
+  "task": "Repair",
+  "instructions": "Keep the oldest request for immediate service.",
+  "path": "debug/10_broken.py",
+  "key": "solutions/10_fixed.py",
+  "result": "first",
+  "page": "book/ch02.md | Workshop 10 | PDF page 51"
+ },
+ {
+  "day": 51,
+  "lesson": "Copies and fixed records",
+  "task": "Predict",
+  "instructions": "Two names can point to one list. If you want a separate list, ask for a copy. A tuple groups values in a fixed order and prevents reassignment of its positions. Unpacking gives each position a useful name. These details matter when you save a best result.",
+  "path": "examples/11_example.py",
+  "key": "examples/11_example.py",
+  "result": "[9, 6] [4, 6]",
+  "page": "book/ch02.md | Workshop 11 | PDF page 53"
+ },
+ {
+  "day": 52,
+  "lesson": "Copies and fixed records",
+  "task": "Explain",
+  "instructions": "Only two list objects exist. The name alias points to the same object as scores. A change through either name appears through the other. The copy still holds four. This copy is shallow, so lists nested inside would remain shared.",
+  "path": "examples/11_example.py",
+  "key": "examples/11_example.py",
+  "result": "[9, 6] [4, 6]",
+  "page": "book/ch02.md | Workshop 11 | PDF page 53"
+ },
+ {
+  "day": 53,
+  "lesson": "Copies and fixed records",
+  "task": "Change",
+  "instructions": "Change alias into a second copy and predict both lists.",
+  "path": "examples/11_example.py",
+  "key": "solutions/11_changed.py",
+  "result": "[4, 6] [4, 6]",
+  "page": "book/ch02.md | Workshop 11 | PDF page 54"
+ },
+ {
+  "day": 54,
+  "lesson": "Copies and fixed records",
+  "task": "Build",
+  "instructions": "Make a tuple for a run called blue with score 0.73. Unpack the pair and print the name followed by the score as a whole percent.",
+  "path": "examples/11_example.py",
+  "key": "solutions/11_answer.py",
+  "result": "blue 73",
+  "page": "book/ch02.md | Workshop 11 | PDF page 54"
+ },
+ {
+  "day": 55,
+  "lesson": "Copies and fixed records",
+  "task": "Repair",
+  "instructions": "The backup of a shopping list must survive an edit.",
+  "path": "debug/11_broken.py",
+  "key": "solutions/11_fixed.py",
+  "result": "['paper']",
+  "page": "book/ch02.md | Workshop 11 | PDF page 54"
+ },
+ {
+  "day": 56,
+  "lesson": "Counting with a dictionary",
+  "task": "Predict",
+  "instructions": "A dictionary maps a key to a value. Imagine one labelled drawer per word. Reading a missing drawer with square brackets raises an error. The get method lets you specify a starting value. You will use the same pattern to count words in training data.",
+  "path": "examples/12_example.py",
+  "key": "examples/12_example.py",
+  "result": "{'fix': 2, 'test': 1}",
+  "page": "book/ch02.md | Workshop 12 | PDF page 56"
+ },
+ {
+  "day": 57,
+  "lesson": "Counting with a dictionary",
+  "task": "Explain",
+  "instructions": "split with no argument cuts text at whitespace. The first fix starts at zero and becomes one. The next word gets its own key. The last fix reads one and stores two. Assigning a value to a key replaces its previous value.",
+  "path": "examples/12_example.py",
+  "key": "examples/12_example.py",
+  "result": "{'fix': 2, 'test': 1}",
+  "page": "book/ch02.md | Workshop 12 | PDF page 56"
+ },
+ {
+  "day": 58,
+  "lesson": "Counting with a dictionary",
+  "task": "Change",
+  "instructions": "Change the last fix to Fix. Count keys before you run it.",
+  "path": "examples/12_example.py",
+  "key": "solutions/12_changed.py",
+  "result": "{'fix': 1, 'test': 1, 'Fix': 1}",
+  "page": "book/ch02.md | Workshop 12 | PDF page 57"
+ },
+ {
+  "day": 59,
+  "lesson": "Counting with a dictionary",
+  "task": "Build",
+  "instructions": "Count requests by category in the string Bug bug Test BUG. Lower the case before counting. Print only the count for bug and the count for a missing feature category.",
+  "path": "examples/12_example.py",
+  "key": "solutions/12_answer.py",
+  "result": "3 0",
+  "page": "book/ch02.md | Workshop 12 | PDF page 57"
+ },
+ {
+  "day": 60,
+  "lesson": "Counting with a dictionary",
+  "task": "Repair",
+  "instructions": "Report one hit on the first sight of a word.",
+  "path": "debug/12_broken.py",
+  "key": "solutions/12_fixed.py",
+  "result": "{'new': 1}",
+  "page": "book/ch02.md | Workshop 12 | PDF page 57"
+ },
+ {
+  "day": 61,
+  "lesson": "Sets and duplicate records",
+  "task": "Predict",
+  "instructions": "A set keeps one copy of each distinct value. Set intersection finds items shared by two groups. A difference keeps items present only on the left. If the same request is in training and evaluation, a model may simply remember the answer.",
+  "path": "examples/13_example.py",
+  "key": "examples/13_example.py",
+  "result": "2\n['b']\n['c']",
+  "page": "book/ch02.md | Workshop 13 | PDF page 59"
+ },
+ {
+  "day": 62,
+  "lesson": "Sets and duplicate records",
+  "task": "Explain",
+  "instructions": "The second b adds no new member. The ampersand selects only b. Subtracting train removes b from dev. sorted produces a list with a predictable order for reports. You should keep duplicate counts before converting rows to sets.",
+  "path": "examples/13_example.py",
+  "key": "examples/13_example.py",
+  "result": "2\n['b']\n['c']",
+  "page": "book/ch02.md | Workshop 13 | PDF page 59"
+ },
+ {
+  "day": 63,
+  "lesson": "Sets and duplicate records",
+  "task": "Change",
+  "instructions": "Make the groups disjoint by replacing b in dev with d.",
+  "path": "examples/13_example.py",
+  "key": "solutions/13_changed.py",
+  "result": "2\n[]\n['c', 'd']",
+  "page": "book/ch02.md | Workshop 13 | PDF page 60"
+ },
+ {
+  "day": 64,
+  "lesson": "Sets and duplicate records",
+  "task": "Build",
+  "instructions": "Given the words red blue red blue green, print the number of repeated occurrences beyond the first copies. Print the unique words in alphabetical order.",
+  "path": "examples/13_example.py",
+  "key": "solutions/13_answer.py",
+  "result": "2\n['blue', 'green', 'red']",
+  "page": "book/ch02.md | Workshop 13 | PDF page 60"
+ },
+ {
+  "day": 65,
+  "lesson": "Sets and duplicate records",
+  "task": "Repair",
+  "instructions": "Only IDs common to both sets should appear.",
+  "path": "debug/13_broken.py",
+  "key": "solutions/13_fixed.py",
+  "result": "[2]",
+  "page": "book/ch02.md | Workshop 13 | PDF page 60"
+ },
+ {
+  "day": 66,
+  "lesson": "Functions with a contract",
+  "task": "Predict",
+  "instructions": "A function names a repeatable calculation. A parameter is a local name for an input. An argument is the actual value supplied by the caller. Decide what your function accepts, what it returns and how it handles an empty input. This agreement is its contract.",
+  "path": "examples/14_example.py",
+  "key": "examples/14_example.py",
+  "result": "5.0\nNone",
+  "page": "book/ch02.md | Workshop 14 | PDF page 64"
+ },
+ {
+  "day": 67,
+  "lesson": "Functions with a contract",
+  "task": "Explain",
+  "instructions": "def creates the function. Its body runs only when you call it. The first return ends the call early for an empty list. None means there is no average. For a nonempty list the second return sends a number back to the caller.",
+  "path": "examples/14_example.py",
+  "key": "examples/14_example.py",
+  "result": "5.0\nNone",
+  "page": "book/ch02.md | Workshop 14 | PDF page 64"
+ },
+ {
+  "day": 68,
+  "lesson": "Functions with a contract",
+  "task": "Change",
+  "instructions": "Give the first call two zero values. Compare a real zero with an absent value.",
+  "path": "examples/14_example.py",
+  "key": "solutions/14_changed.py",
+  "result": "0.0\nNone",
+  "page": "book/ch02.md | Workshop 14 | PDF page 65"
+ },
+ {
+  "day": 69,
+  "lesson": "Functions with a contract",
+  "task": "Build",
+  "instructions": "Write a function with a default limit of 10. Return True when a count reaches the limit. Call it once with the default and once with a custom limit.",
+  "path": "examples/14_example.py",
+  "key": "solutions/14_answer.py",
+  "result": "False True",
+  "page": "book/ch02.md | Workshop 14 | PDF page 65"
+ },
+ {
+  "day": 70,
+  "lesson": "Functions with a contract",
+  "task": "Repair",
+  "instructions": "A caller needs a number it can reuse. Display it once.",
+  "path": "debug/14_broken.py",
+  "key": "solutions/14_fixed.py",
+  "result": "8",
+  "page": "book/ch02.md | Workshop 14 | PDF page 65"
+ },
+ {
+  "day": 71,
+  "lesson": "Recovering from bad input",
+  "task": "Predict",
+  "instructions": "An exception reports that an operation could not finish. A try block marks the risky work. An except block names a failure that you know how to handle. Catching a narrow error keeps unrelated mistakes visible. Read a traceback from the final message back to your line.",
+  "path": "examples/15_example.py",
+  "key": "examples/15_example.py",
+  "result": "12 None",
+  "page": "book/ch02.md | Workshop 15 | PDF page 67"
+ },
+ {
+  "day": 72,
+  "lesson": "Recovering from bad input",
+  "task": "Explain",
+  "instructions": "Python enters the same function twice. The second conversion fails before value receives anything. Control jumps to except. A missing number is different from a measured zero. The caller can check for None and ask the person to try again.",
+  "path": "examples/15_example.py",
+  "key": "examples/15_example.py",
+  "result": "12 None",
+  "page": "book/ch02.md | Workshop 15 | PDF page 67"
+ },
+ {
+  "day": 73,
+  "lesson": "Recovering from bad input",
+  "task": "Change",
+  "instructions": "Try a minus sign in front of 12. Does successful conversion guarantee a valid age?",
+  "path": "examples/15_example.py",
+  "key": "solutions/15_changed.py",
+  "result": "-12 None",
+  "page": "book/ch02.md | Workshop 15 | PDF page 68"
+ },
+ {
+  "day": 74,
+  "lesson": "Recovering from bad input",
+  "task": "Build",
+  "instructions": "Accept a positive batch size in text. Return None for bad digits, zero or a negative number. Show all three failures and one valid input.",
+  "path": "examples/15_example.py",
+  "key": "solutions/15_answer.py",
+  "result": "None\nNone\nNone\n8",
+  "page": "book/ch02.md | Workshop 15 | PDF page 68"
+ },
+ {
+  "day": 75,
+  "lesson": "Recovering from bad input",
+  "task": "Repair",
+  "instructions": "Zero is a valid count. Only failed conversions should return None.",
+  "path": "debug/15_broken.py",
+  "key": "solutions/15_fixed.py",
+  "result": "0",
+  "page": "book/ch02.md | Workshop 15 | PDF page 68"
+ },
+ {
+  "day": 76,
+  "lesson": "Text files that survive a restart",
+  "task": "Predict",
+  "instructions": "A file lets one run leave information for the next. A path tells the operating system where to look. The standard library contains tools that ship with Python. An import makes one available. Path from pathlib knows how to read and write files.",
+  "path": "examples/16_example.py",
+  "key": "examples/16_example.py",
+  "result": "['open', 'closed']",
+  "page": "book/ch02.md | Workshop 16 | PDF page 70"
+ },
+ {
+  "day": 77,
+  "lesson": "Text files that survive a restart",
+  "task": "Explain",
+  "instructions": "The path is relative to the folder your terminal is using. The two characters backslash and n in the source stand for a newline. Encoding tells Python how to turn letters into bytes. write_text replaces existing contents, so use an empty practice folder.",
+  "path": "examples/16_example.py",
+  "key": "examples/16_example.py",
+  "result": "['open', 'closed']",
+  "page": "book/ch02.md | Workshop 16 | PDF page 70"
+ },
+ {
+  "day": 78,
+  "lesson": "Text files that survive a restart",
+  "task": "Change",
+  "instructions": "Put a blank row between the two states. Inspect the empty string in the result.",
+  "path": "examples/16_example.py",
+  "key": "solutions/16_changed.py",
+  "result": "['open', '', 'closed']",
+  "page": "book/ch02.md | Workshop 16 | PDF page 71"
+ },
+ {
+  "day": 79,
+  "lesson": "Text files that survive a restart",
+  "task": "Build",
+  "instructions": "Create practice_list.txt with two names and a blank line. Read it back. Ignore lines that are empty after stripping spaces and print the count.",
+  "path": "examples/16_example.py",
+  "key": "solutions/16_answer.py",
+  "result": "2",
+  "page": "book/ch02.md | Workshop 16 | PDF page 71"
+ },
+ {
+  "day": 80,
+  "lesson": "Text files that survive a restart",
+  "task": "Repair",
+  "instructions": "Read two lines without inventing an empty final record.",
+  "path": "debug/16_broken.py",
+  "key": "solutions/16_fixed.py",
+  "result": "['a', 'b']",
+  "page": "book/ch02.md | Workshop 16 | PDF page 71"
+ },
+ {
+  "day": 81,
+  "lesson": "Tables and quoted commas",
+  "task": "Predict",
+  "instructions": "A CSV file represents rows with fields separated by commas. A comma inside a quoted field belongs to that field. Use a reader that knows this rule. The with statement closes a file even if the block raises an exception. Write and read in separate blocks.",
+  "path": "examples/17_example.py",
+  "key": "examples/17_example.py",
+  "result": "fix, test 8",
+  "page": "book/ch02.md | Workshop 17 | PDF page 73"
+ },
+ {
+  "day": 82,
+  "lesson": "Tables and quoted commas",
+  "task": "Explain",
+  "instructions": "The writer quotes the first field. DictReader takes the first row as column names and gives you one dictionary per later row. Each value starts as text, even when it looks numeric. Opening with w replaces the example file.",
+  "path": "examples/17_example.py",
+  "key": "examples/17_example.py",
+  "result": "fix, test 8",
+  "page": "book/ch02.md | Workshop 17 | PDF page 73"
+ },
+ {
+  "day": 83,
+  "lesson": "Tables and quoted commas",
+  "task": "Change",
+  "instructions": "Give the repair a cost of twelve and check the new total.",
+  "path": "examples/17_example.py",
+  "key": "solutions/17_changed.py",
+  "result": "fix, test 13",
+  "page": "book/ch02.md | Workshop 17 | PDF page 74"
+ },
+ {
+  "day": 84,
+  "lesson": "Tables and quoted commas",
+  "task": "Build",
+  "instructions": "Read a tiny CSV from memory. Use StringIO as a file and sum two prices. Include a header named price. Then try a price with a missing value.",
+  "path": "examples/17_example.py",
+  "key": "solutions/17_answer.py",
+  "result": "16",
+  "page": "book/ch02.md | Workshop 17 | PDF page 74"
+ },
+ {
+  "day": 85,
+  "lesson": "Tables and quoted commas",
+  "task": "Repair",
+  "instructions": "A quoted comma belongs to one city name.",
+  "path": "debug/17_broken.py",
+  "key": "solutions/17_fixed.py",
+  "result": "['Karachi, PK', '7']",
+  "page": "book/ch02.md | Workshop 17 | PDF page 74"
+ },
+ {
+  "day": 86,
+  "lesson": "JSON and a saved setting",
+  "task": "Predict",
+  "instructions": "JSON represents text, numbers, lists, named fields and a few special values in a portable format. Use it for a model setting that you want to read again. dumps builds a string. loads parses that string into Python values. Use double quotes for JSON field names.",
+  "path": "examples/18_example.py",
+  "key": "examples/18_example.py",
+  "result": "{\"steps\": 40, \"fast\": true}\n80",
+  "page": "book/ch02.md | Workshop 18 | PDF page 76"
+ },
+ {
+  "day": 87,
+  "lesson": "JSON and a saved setting",
+  "task": "Explain",
+  "instructions": "The Python Boolean True becomes true in JSON and returns as a Boolean. The second print reads a field from the restored dictionary. Loading valid JSON tells you the grammar was right. You still have to check that each required field has a sensible value.",
+  "path": "examples/18_example.py",
+  "key": "examples/18_example.py",
+  "result": "{\"steps\": 40, \"fast\": true}\n80",
+  "page": "book/ch02.md | Workshop 18 | PDF page 76"
+ },
+ {
+  "day": 88,
+  "lesson": "JSON and a saved setting",
+  "task": "Change",
+  "instructions": "Save 60 steps in place of 40. Predict both lines.",
+  "path": "examples/18_example.py",
+  "key": "solutions/18_changed.py",
+  "result": "{\"steps\": 60, \"fast\": true}\n120",
+  "page": "book/ch02.md | Workshop 18 | PDF page 77"
+ },
+ {
+  "day": 89,
+  "lesson": "JSON and a saved setting",
+  "task": "Build",
+  "instructions": "Save a list of two labels to practice_labels.json. Load the file and print the final label. Keep the list in its original order.",
+  "path": "examples/18_example.py",
+  "key": "solutions/18_answer.py",
+  "result": "repair",
+  "page": "book/ch02.md | Workshop 18 | PDF page 77"
+ },
+ {
+  "day": 90,
+  "lesson": "JSON and a saved setting",
+  "task": "Repair",
+  "instructions": "Write a JSON Boolean rather than a word that looks like one.",
+  "path": "debug/18_broken.py",
+  "key": "solutions/18_fixed.py",
+  "result": "{\"ready\": false}",
+  "page": "book/ch02.md | Workshop 18 | PDF page 77"
+ },
+ {
+  "day": 91,
+  "lesson": "Comprehensions and filters",
+  "task": "Predict",
+  "instructions": "A comprehension builds a new collection from a rule. Read the loop first, then the filter, then the expression at the front. Use an ordinary loop if the one-line version hides important decisions. This pattern helps you clean input without changing the raw records.",
+  "path": "examples/19_example.py",
+  "key": "examples/19_example.py",
+  "result": "['fix', 'test']\n[' FIX ', '', ' Test']",
+  "page": "book/ch03.md | Workshop 19 | PDF page 84"
+ },
+ {
+  "day": 92,
+  "lesson": "Comprehensions and filters",
+  "task": "Explain",
+  "instructions": "The name s visits each string in turn. The filter removes rows that become empty after trimming. The expression returns the cleaned version of each remaining string. The original list still contains its spaces, which can help you investigate bad input.",
+  "path": "examples/19_example.py",
+  "key": "examples/19_example.py",
+  "result": "['fix', 'test']\n[' FIX ', '', ' Test']",
+  "page": "book/ch03.md | Workshop 19 | PDF page 84"
+ },
+ {
+  "day": 93,
+  "lesson": "Comprehensions and filters",
+  "task": "Change",
+  "instructions": "Remove the filter and look for the extra empty element.",
+  "path": "examples/19_example.py",
+  "key": "solutions/19_changed.py",
+  "result": "['fix', '', 'test']\n[' FIX ', '', ' Test']",
+  "page": "book/ch03.md | Workshop 19 | PDF page 85"
+ },
+ {
+  "day": 94,
+  "lesson": "Comprehensions and filters",
+  "task": "Build",
+  "instructions": "Make a dictionary that maps each of the names Ada, Sam and Norah to its length. Include only names longer than three letters.",
+  "path": "examples/19_example.py",
+  "key": "solutions/19_answer.py",
+  "result": "{'Norah': 5}",
+  "page": "book/ch03.md | Workshop 19 | PDF page 85"
+ },
+ {
+  "day": 95,
+  "lesson": "Comprehensions and filters",
+  "task": "Repair",
+  "instructions": "Keep valid zero readings and discard missing values only.",
+  "path": "debug/19_broken.py",
+  "key": "solutions/19_fixed.py",
+  "result": "[0, 3]",
+  "page": "book/ch03.md | Workshop 19 | PDF page 85"
+ },
+ {
+  "day": 96,
+  "lesson": "Matching rows with labels",
+  "task": "Predict",
+  "instructions": "Two lists often describe the same data. The first may hold messages and the second their labels. zip pairs corresponding items. enumerate adds a counter. A strict length check protects against silent loss at the end of a file.",
+  "path": "examples/20_example.py",
+  "key": "examples/20_example.py",
+  "result": "1 save build\n2 crash fix",
+  "page": "book/ch03.md | Workshop 20 | PDF page 87"
+ },
+ {
+  "day": 97,
+  "lesson": "Matching rows with labels",
+  "task": "Explain",
+  "instructions": "Each trip obtains one pair and a row number. Unpacking separates the message from its label. Starting at one makes the report convenient to read. Python still uses zero for the first list position. The zip object is consumed as you read it.",
+  "path": "examples/20_example.py",
+  "key": "examples/20_example.py",
+  "result": "1 save build\n2 crash fix",
+  "page": "book/ch03.md | Workshop 20 | PDF page 87"
+ },
+ {
+  "day": 98,
+  "lesson": "Matching rows with labels",
+  "task": "Change",
+  "instructions": "Change the report to start at zero.",
+  "path": "examples/20_example.py",
+  "key": "solutions/20_changed.py",
+  "result": "0 save build\n1 crash fix",
+  "page": "book/ch03.md | Workshop 20 | PDF page 88"
+ },
+ {
+  "day": 99,
+  "lesson": "Matching rows with labels",
+  "task": "Build",
+  "instructions": "Compare expected labels A, B, A with predictions A, A, A. Print the row numbers that disagree, starting at one.",
+  "path": "examples/20_example.py",
+  "key": "solutions/20_answer.py",
+  "result": "Review row 2",
+  "page": "book/ch03.md | Workshop 20 | PDF page 88"
+ },
+ {
+  "day": 100,
+  "lesson": "Matching rows with labels",
+  "task": "Repair",
+  "instructions": "Print each row with its label in the original order.",
+  "path": "debug/20_broken.py",
+  "key": "solutions/20_fixed.py",
+  "result": "[(3, 'fix'), (1, 'ask')]",
+  "page": "book/ch03.md | Workshop 20 | PDF page 88"
+ },
+ {
+  "day": 101,
+  "lesson": "Modules and reusable tools",
+  "task": "Predict",
+  "instructions": "A module is a Python file you can import. A package groups modules. Separate reusable calculations from commands that should run only when a person starts the file directly. Python sets the special name __name__ to the string __main__ for the entry file.",
+  "path": "examples/21_example.py",
+  "key": "examples/21_example.py",
+  "result": "2.33",
+  "page": "book/ch03.md | Workshop 21 | PDF page 90"
+ },
+ {
+  "day": 102,
+  "lesson": "Modules and reusable tools",
+  "task": "Explain",
+  "instructions": "Importing mean gives this module one function from the standard library. round keeps the displayed result short. Saving this example as summary.py lets a second file in the same directory use from summary import report without printing the demonstration.",
+  "path": "examples/21_example.py",
+  "key": "examples/21_example.py",
+  "result": "2.33",
+  "page": "book/ch03.md | Workshop 21 | PDF page 90"
+ },
+ {
+  "day": 103,
+  "lesson": "Modules and reusable tools",
+  "task": "Change",
+  "instructions": "Keep one digit after the decimal point.",
+  "path": "examples/21_example.py",
+  "key": "solutions/21_changed.py",
+  "result": "2.3",
+  "page": "book/ch03.md | Workshop 21 | PDF page 91"
+ },
+ {
+  "day": 104,
+  "lesson": "Modules and reusable tools",
+  "task": "Build",
+  "instructions": "Write a reusable spread function. For a nonempty list, return the largest value minus the smallest. Put the demonstration for 7, 1, 4 under a main guard.",
+  "path": "examples/21_example.py",
+  "key": "solutions/21_answer.py",
+  "result": "6",
+  "page": "book/ch03.md | Workshop 21 | PDF page 91"
+ },
+ {
+  "day": 105,
+  "lesson": "Modules and reusable tools",
+  "task": "Repair",
+  "instructions": "Round the report once, after taking the mean.",
+  "path": "debug/21_broken.py",
+  "key": "solutions/21_fixed.py",
+  "result": "2",
+  "page": "book/ch03.md | Workshop 21 | PDF page 91"
+ },
+ {
+  "day": 106,
+  "lesson": "Objects that keep state",
+  "task": "Predict",
+  "instructions": "A class describes how to build objects. Each object can remember its own data. A method is a function attached to a class. Inside a method, self names the object receiving the call. You will meet this design again when you build a neural network.",
+  "path": "examples/22_example.py",
+  "key": "examples/22_example.py",
+  "result": "4 0",
+  "page": "book/ch03.md | Workshop 22 | PDF page 95"
+ },
+ {
+  "day": 107,
+  "lesson": "Objects that keep state",
+  "task": "Explain",
+  "instructions": "Creating a Meter calls its initializer. Each new meter starts at zero. The call a.add(4) passes a as self. No method was called on b. This is a useful way to keep a training counter separate from a validation counter.",
+  "path": "examples/22_example.py",
+  "key": "examples/22_example.py",
+  "result": "4 0",
+  "page": "book/ch03.md | Workshop 22 | PDF page 95"
+ },
+ {
+  "day": 108,
+  "lesson": "Objects that keep state",
+  "task": "Change",
+  "instructions": "Insert a call just before print to give the second meter a count of three.",
+  "path": "examples/22_example.py",
+  "key": "solutions/22_changed.py",
+  "result": "4 3",
+  "page": "book/ch03.md | Workshop 22 | PDF page 96"
+ },
+ {
+  "day": 109,
+  "lesson": "Objects that keep state",
+  "task": "Build",
+  "instructions": "Create a Counter that starts at a chosen value. Add a reset method that returns the count to zero. Show a count of six before and after the reset.",
+  "path": "examples/22_example.py",
+  "key": "solutions/22_answer.py",
+  "result": "6\n0",
+  "page": "book/ch03.md | Workshop 22 | PDF page 96"
+ },
+ {
+  "day": 110,
+  "lesson": "Objects that keep state",
+  "task": "Repair",
+  "instructions": "Two desks need independent notes.",
+  "path": "debug/22_broken.py",
+  "key": "solutions/22_fixed.py",
+  "result": "[]",
+  "page": "book/ch03.md | Workshop 22 | PDF page 96"
+ },
+ {
+  "day": 111,
+  "lesson": "Generators for large files",
+  "task": "Predict",
+  "instructions": "A generator produces values one at a time. The yield statement sends a value out while preserving the local state. The next request resumes just after that point. This helps you process files too large to hold in memory, provided each record fits.",
+  "path": "examples/23_example.py",
+  "key": "examples/23_example.py",
+  "result": "1\n[3]",
+  "page": "book/ch03.md | Workshop 23 | PDF page 98"
+ },
+ {
+  "day": 112,
+  "lesson": "Generators for large files",
+  "task": "Explain",
+  "instructions": "The call to lengths creates a generator. The first next reaches the first yield and returns one. Converting the remainder to a list continues the loop. The empty row is skipped and the first result is already gone.",
+  "path": "examples/23_example.py",
+  "key": "examples/23_example.py",
+  "result": "1\n[3]",
+  "page": "book/ch03.md | Workshop 23 | PDF page 98"
+ },
+ {
+  "day": 113,
+  "lesson": "Generators for large files",
+  "task": "Change",
+  "instructions": "Supply a two-letter middle row and check the remainder.",
+  "path": "examples/23_example.py",
+  "key": "solutions/23_changed.py",
+  "result": "1\n[2, 3]",
+  "page": "book/ch03.md | Workshop 23 | PDF page 99"
+ },
+ {
+  "day": 114,
+  "lesson": "Generators for large files",
+  "task": "Build",
+  "instructions": "Write a generator that yields squares from one through four. Add the values without first making a list. Try to sum the same generator twice.",
+  "path": "examples/23_example.py",
+  "key": "solutions/23_answer.py",
+  "result": "30 0",
+  "page": "book/ch03.md | Workshop 23 | PDF page 99"
+ },
+ {
+  "day": 115,
+  "lesson": "Generators for large files",
+  "task": "Repair",
+  "instructions": "Sum the same three values twice.",
+  "path": "debug/23_broken.py",
+  "key": "solutions/23_fixed.py",
+  "result": "3 3",
+  "page": "book/ch03.md | Workshop 23 | PDF page 99"
+ },
+ {
+  "day": 116,
+  "lesson": "Tests that name a failure",
+  "task": "Predict",
+  "instructions": "A test checks a claim that can be wrong. Choose small cases where you can calculate the expected answer yourself. An assertion stops execution when its expression is false. A type hint describes an intended type for tools and readers. Python does not enforce it automatically.",
+  "path": "examples/24_example.py",
+  "key": "examples/24_example.py",
+  "result": "Checks passed",
+  "page": "book/ch03.md | Workshop 24 | PDF page 101"
+ },
+ {
+  "day": 117,
+  "lesson": "Tests that name a failure",
+  "task": "Explain",
+  "instructions": "The guard rejects impossible sizes even if Python runs with assertions disabled. The two tests cover an empty input and a partial group. Failure at an assertion gives you the line of the broken claim. Keep tests separate from validation of user data.",
+  "path": "examples/24_example.py",
+  "key": "examples/24_example.py",
+  "result": "Checks passed",
+  "page": "book/ch03.md | Workshop 24 | PDF page 101"
+ },
+ {
+  "day": 118,
+  "lesson": "Tests that name a failure",
+  "task": "Change",
+  "instructions": "Check an exact multiple instead of the partial group.",
+  "path": "examples/24_example.py",
+  "key": "solutions/24_changed.py",
+  "result": "Checks passed",
+  "page": "book/ch03.md | Workshop 24 | PDF page 102"
+ },
+ {
+  "day": 119,
+  "lesson": "Tests that name a failure",
+  "task": "Build",
+  "instructions": "Test a clamp that keeps scores between zero and one. Include a negative value, a fraction in range and a value above one.",
+  "path": "examples/24_example.py",
+  "key": "solutions/24_answer.py",
+  "result": "Three cases passed",
+  "page": "book/ch03.md | Workshop 24 | PDF page 102"
+ },
+ {
+  "day": 120,
+  "lesson": "Tests that name a failure",
+  "task": "Repair",
+  "instructions": "A check must compare values rather than two nonzero truth values.",
+  "path": "debug/24_broken.py",
+  "key": "solutions/24_fixed.py",
+  "result": "False",
+  "page": "book/ch03.md | Workshop 24 | PDF page 102"
+ },
+ {
+  "day": 121,
+  "lesson": "Sorting and reproducible samples",
+  "task": "Predict",
+  "instructions": "A key function tells sorted which part of a record to compare. Random sampling answers a different question. It chooses records without using that order as a score. A seed gives a random generator a repeatable starting state for experiments.",
+  "path": "examples/25_example.py",
+  "key": "examples/25_example.py",
+  "result": "['red', 'blue', 'purple']\n['red', 'purple']",
+  "page": "book/ch03.md | Workshop 25 | PDF page 104"
+ },
+ {
+  "day": 122,
+  "lesson": "Sorting and reproducible samples",
+  "task": "Explain",
+  "instructions": "The key len returns the string length. Python preserves the original order for equal keys. sample chooses two distinct positions. Saving a seed helps repeat a run with the same software and input order. Saving the selected IDs is an even stronger record.",
+  "path": "examples/25_example.py",
+  "key": "examples/25_example.py",
+  "result": "['red', 'blue', 'purple']\n['red', 'purple']",
+  "page": "book/ch03.md | Workshop 25 | PDF page 104"
+ },
+ {
+  "day": 123,
+  "lesson": "Sorting and reproducible samples",
+  "task": "Change",
+  "instructions": "Sort the longest string first. Keep the sample input unchanged.",
+  "path": "examples/25_example.py",
+  "key": "solutions/25_changed.py",
+  "result": "['purple', 'blue', 'red']\n['red', 'purple']",
+  "page": "book/ch03.md | Workshop 25 | PDF page 105"
+ },
+ {
+  "day": 124,
+  "lesson": "Sorting and reproducible samples",
+  "task": "Build",
+  "instructions": "Use a local random generator with seed 12 to shuffle five IDs. Keep the original list intact. Put three IDs in training and two in development. Confirm there is no overlap.",
+  "path": "examples/25_example.py",
+  "key": "solutions/25_answer.py",
+  "result": "[0, 1, 4] [2, 3]",
+  "page": "book/ch03.md | Workshop 25 | PDF page 105"
+ },
+ {
+  "day": 125,
+  "lesson": "Sorting and reproducible samples",
+  "task": "Repair",
+  "instructions": "Choose the shortest name rather than the first alphabetically.",
+  "path": "debug/25_broken.py",
+  "key": "solutions/25_fixed.py",
+  "result": "Zoe",
+  "page": "book/ch03.md | Workshop 25 | PDF page 105"
+ },
+ {
+  "day": 126,
+  "lesson": "A vector is an ordered measurement",
+  "task": "Predict",
+  "instructions": "Represent a request with two counts. Put the number of error words first and the number of feature words second. A vector is an ordered collection of numbers. A weight tells us how much one measurement contributes to a score. In a dot product we multiply matching entries and add.",
+  "path": "examples/26_example.py",
+  "key": "examples/26_example.py",
+  "result": "5",
+  "page": "book/ch04.md | Workshop 26 | PDF page 112"
+ },
+ {
+  "day": 127,
+  "lesson": "A vector is an ordered measurement",
+  "task": "Explain",
+  "instructions": "Two error words contribute six. One feature word removes one. The result is a scalar, a single number. A positive score could favor repair. A negative score could favor a new feature. The meaning depends on your choice of weights and threshold.",
+  "path": "examples/26_example.py",
+  "key": "examples/26_example.py",
+  "result": "5",
+  "page": "book/ch04.md | Workshop 26 | PDF page 112"
+ },
+ {
+  "day": 128,
+  "lesson": "A vector is an ordered measurement",
+  "task": "Change",
+  "instructions": "Double the second count while holding the weights fixed.",
+  "path": "examples/26_example.py",
+  "key": "solutions/26_changed.py",
+  "result": "4",
+  "page": "book/ch04.md | Workshop 26 | PDF page 113"
+ },
+ {
+  "day": 129,
+  "lesson": "A vector is an ordered measurement",
+  "task": "Build",
+  "instructions": "Write a dot function that also accepts three features. Compute the price of 2 pens, 3 notebooks and 1 ruler at prices 4, 10 and 6.",
+  "path": "examples/26_example.py",
+  "key": "solutions/26_answer.py",
+  "result": "44",
+  "page": "book/ch04.md | Workshop 26 | PDF page 113"
+ },
+ {
+  "day": 130,
+  "lesson": "A vector is an ordered measurement",
+  "task": "Repair",
+  "instructions": "A dot product pairs matching positions.",
+  "path": "debug/26_broken.py",
+  "key": "solutions/26_fixed.py",
+  "result": "11",
+  "page": "book/ch04.md | Workshop 26 | PDF page 113"
+ },
+ {
+  "day": 131,
+  "lesson": "Matrices turn rows into scores",
+  "task": "Predict",
+  "instructions": "A matrix is a rectangle of numbers. A shape tells you its row and column counts. NumPy is a library that works on whole arrays at once. For A @ B, the inner dimensions must match. Each output cell is a dot product of one row from A and one column from B.",
+  "path": "examples/27_example.py",
+  "key": "examples/27_example.py",
+  "result": "(3, 2)\n[[5, 2], [-3, 6], [2, 2]]",
+  "page": "book/ch04.md | Workshop 27 | PDF page 115"
+ },
+ {
+  "day": 132,
+  "lesson": "Matrices turn rows into scores",
+  "task": "Explain",
+  "instructions": "Three messages each have two features. Two columns of weights define two scores per message. The first output row is five and two. The last row is two and two. The shape rule is (3, 2) times (2, 2) gives (3, 2). The star operator would request elementwise multiplication.",
+  "path": "examples/27_example.py",
+  "key": "examples/27_example.py",
+  "result": "(3, 2)\n[[5, 2], [-3, 6], [2, 2]]",
+  "page": "book/ch04.md | Workshop 27 | PDF page 115"
+ },
+ {
+  "day": 133,
+  "lesson": "Matrices turn rows into scores",
+  "task": "Change",
+  "instructions": "Reverse the sign of the penalty in the second row of weights.",
+  "path": "examples/27_example.py",
+  "key": "solutions/27_changed.py",
+  "result": "(3, 2)\n[[7, 2], [3, 6], [4, 2]]",
+  "page": "book/ch04.md | Workshop 27 | PDF page 116"
+ },
+ {
+  "day": 134,
+  "lesson": "Matrices turn rows into scores",
+  "task": "Build",
+  "instructions": "Score two rows with three features each. Give the first and last feature weight one and the middle feature zero. Use a column of weights to preserve a two-dimensional result.",
+  "path": "examples/27_example.py",
+  "key": "solutions/27_answer.py",
+  "result": "[[3], [10]]",
+  "page": "book/ch04.md | Workshop 27 | PDF page 116"
+ },
+ {
+  "day": 135,
+  "lesson": "Matrices turn rows into scores",
+  "task": "Repair",
+  "instructions": "Each row should produce one score per weight column.",
+  "path": "debug/27_broken.py",
+  "key": "solutions/27_fixed.py",
+  "result": "[[5, 8], [1, 2]]",
+  "page": "book/ch04.md | Workshop 27 | PDF page 116"
+ },
+ {
+  "day": 136,
+  "lesson": "Averages and spread",
+  "task": "Predict",
+  "instructions": "A mean shares a total equally. Variance measures the average squared distance from that mean here. Its square root is the population standard deviation. Subtract a mean and divide by a spread to express measurements in comparable units. Fit those statistics on training data alone.",
+  "path": "examples/28_example.py",
+  "key": "examples/28_example.py",
+  "result": "4.0 1.633\n[-1.22, 0.0, 1.22]",
+  "page": "book/ch04.md | Workshop 28 | PDF page 118"
+ },
+ {
+  "day": 137,
+  "lesson": "Averages and spread",
+  "task": "Explain",
+  "instructions": "The distances from four are minus two, zero and two. The mean square is eight divided by three. NumPy applies a scalar to every element. This automatic size matching is called broadcasting. Standardized zero means the original value was at the mean.",
+  "path": "examples/28_example.py",
+  "key": "examples/28_example.py",
+  "result": "4.0 1.633\n[-1.22, 0.0, 1.22]",
+  "page": "book/ch04.md | Workshop 28 | PDF page 118"
+ },
+ {
+  "day": 138,
+  "lesson": "Averages and spread",
+  "task": "Change",
+  "instructions": "Increase all three numbers by ten. Which printed values stay the same?",
+  "path": "examples/28_example.py",
+  "key": "solutions/28_changed.py",
+  "result": "14.0 1.633\n[-1.22, 0.0, 1.22]",
+  "page": "book/ch04.md | Workshop 28 | PDF page 119"
+ },
+ {
+  "day": 139,
+  "lesson": "Averages and spread",
+  "task": "Build",
+  "instructions": "Normalize each column separately for rows [1, 4] and [3, 4]. Use axis zero to reduce across rows. Replace a zero divisor with one using np.where.",
+  "path": "examples/28_example.py",
+  "key": "solutions/28_answer.py",
+  "result": "[[-1.0, 0.0], [1.0, 0.0]]",
+  "page": "book/ch04.md | Workshop 28 | PDF page 119"
+ },
+ {
+  "day": 140,
+  "lesson": "Averages and spread",
+  "task": "Repair",
+  "instructions": "Subtract each column mean from its own column.",
+  "path": "debug/28_broken.py",
+  "key": "solutions/28_fixed.py",
+  "result": "[0.0, 0.0]",
+  "page": "book/ch04.md | Workshop 28 | PDF page 119"
+ },
+ {
+  "day": 141,
+  "lesson": "Conditional probability",
+  "task": "Predict",
+  "instructions": "Probability describes a share of possible outcomes. A conditional probability restricts the group before measuring that share. Ask how often a message is urgent among messages that mention a crash. Dividing by all messages would answer another question.",
+  "path": "examples/29_example.py",
+  "key": "examples/29_example.py",
+  "result": "1 2 0.5",
+  "page": "book/ch04.md | Workshop 29 | PDF page 121"
+ },
+ {
+  "day": 142,
+  "lesson": "Conditional probability",
+  "task": "Explain",
+  "instructions": "One row in the selected pair contains urgent. Summing Boolean values counts True as one and False as zero. The result is an observed rate in a tiny sample. It gives weak evidence about a future customer. A rate should travel with its sample size.",
+  "path": "examples/29_example.py",
+  "key": "examples/29_example.py",
+  "result": "1 2 0.5",
+  "page": "book/ch04.md | Workshop 29 | PDF page 121"
+ },
+ {
+  "day": 143,
+  "lesson": "Conditional probability",
+  "task": "Change",
+  "instructions": "Change slow to crash. Recompute the denominator by hand.",
+  "path": "examples/29_example.py",
+  "key": "solutions/29_changed.py",
+  "result": "1 3 0.3333333333333333",
+  "page": "book/ch04.md | Workshop 29 | PDF page 122"
+ },
+ {
+  "day": 144,
+  "lesson": "Conditional probability",
+  "task": "Build",
+  "instructions": "Among the labels fix, fix, ask, estimate the probability of ask. Then add one imaginary count for each of the two possible labels and recalculate.",
+  "path": "examples/29_example.py",
+  "key": "solutions/29_answer.py",
+  "result": "0.333\n0.4",
+  "page": "book/ch04.md | Workshop 29 | PDF page 122"
+ },
+ {
+  "day": 145,
+  "lesson": "Conditional probability",
+  "task": "Repair",
+  "instructions": "Three alerts came from ten urgent jobs among 100 jobs. Find the alert share among urgent jobs.",
+  "path": "debug/29_broken.py",
+  "key": "solutions/29_fixed.py",
+  "result": "0.3",
+  "page": "book/ch04.md | Workshop 29 | PDF page 122"
+ },
+ {
+  "day": 146,
+  "lesson": "Scores become probabilities",
+  "task": "Predict",
+  "instructions": "A model can produce any real score. Softmax turns a set of scores into positive shares adding up to one in exact arithmetic. Exponentiation makes every weight positive. Dividing by the sum makes a distribution. Subtracting the maximum first avoids exponentiating very large positive numbers.",
+  "path": "examples/30_example.py",
+  "key": "examples/30_example.py",
+  "result": "[0.665, 0.245, 0.09]",
+  "page": "book/ch04.md | Workshop 30 | PDF page 124"
+ },
+ {
+  "day": 147,
+  "lesson": "Scores become probabilities",
+  "task": "Explain",
+  "instructions": "After subtracting 1001 the largest exponent is zero. Its weight is one. The next two weights are about 0.368 and 0.135. Shifting all scores by one amount multiplies all original weights by the same factor, which cancels in the final ratio.",
+  "path": "examples/30_example.py",
+  "key": "examples/30_example.py",
+  "result": "[0.665, 0.245, 0.09]",
+  "page": "book/ch04.md | Workshop 30 | PDF page 124"
+ },
+ {
+  "day": 148,
+  "lesson": "Scores become probabilities",
+  "task": "Change",
+  "instructions": "Use three identical scores and predict the shares before rounding.",
+  "path": "examples/30_example.py",
+  "key": "solutions/30_changed.py",
+  "result": "[0.333, 0.333, 0.333]",
+  "page": "book/ch04.md | Workshop 30 | PDF page 125"
+ },
+ {
+  "day": 149,
+  "lesson": "Scores become probabilities",
+  "task": "Build",
+  "instructions": "Compute the loss of a correct class assigned probability 0.8 and again for 0.1. Use the negative natural logarithm. A smaller loss means less surprise.",
+  "path": "examples/30_example.py",
+  "key": "solutions/30_answer.py",
+  "result": "0.8 0.223\n0.1 2.303",
+  "page": "book/ch04.md | Workshop 30 | PDF page 125"
+ },
+ {
+  "day": 150,
+  "lesson": "Scores become probabilities",
+  "task": "Repair",
+  "instructions": "Two equal logits should get equal halves even if the logits are negative.",
+  "path": "debug/30_broken.py",
+  "key": "solutions/30_fixed.py",
+  "result": "0.5",
+  "page": "book/ch04.md | Workshop 30 | PDF page 125"
+ },
+ {
+  "day": 151,
+  "lesson": "Slope and the direction of change",
+  "task": "Predict",
+  "instructions": "A derivative measures how fast a result changes near one input. Imagine walking on a curve whose height is a penalty. Sample the height a little to the right and a little to the left. Divide the difference by the distance between the two sample points to estimate the slope.",
+  "path": "examples/31_example.py",
+  "key": "examples/31_example.py",
+  "result": "4.0 4.0",
+  "page": "book/ch04.md | Workshop 31 | PDF page 129"
+ },
+ {
+  "day": 152,
+  "lesson": "Slope and the direction of change",
+  "task": "Explain",
+  "instructions": "Squaring means multiplying a number by itself. The exact derivative of this square is twice the distance from three. At five it equals four. A positive slope means a small move toward smaller w reduces the penalty. At a flat point the local slope alone gives no direction.",
+  "path": "examples/31_example.py",
+  "key": "examples/31_example.py",
+  "result": "4.0 4.0",
+  "page": "book/ch04.md | Workshop 31 | PDF page 129"
+ },
+ {
+  "day": 153,
+  "lesson": "Slope and the direction of change",
+  "task": "Change",
+  "instructions": "Move the starting point to one. Check the sign.",
+  "path": "examples/31_example.py",
+  "key": "solutions/31_changed.py",
+  "result": "-4.0 -4.0",
+  "page": "book/ch04.md | Workshop 31 | PDF page 130"
+ },
+ {
+  "day": 154,
+  "lesson": "Slope and the direction of change",
+  "task": "Build",
+  "instructions": "Start at five. Subtract 0.1 times the exact slope on three successive steps. Print each new weight and its squared distance from three.",
+  "path": "examples/31_example.py",
+  "key": "solutions/31_answer.py",
+  "result": "4.6 2.56\n4.28 1.6384\n4.024 1.0486",
+  "page": "book/ch04.md | Workshop 31 | PDF page 130"
+ },
+ {
+  "day": 155,
+  "lesson": "Slope and the direction of change",
+  "task": "Repair",
+  "instructions": "A centered difference uses the full distance between sample points.",
+  "path": "debug/31_broken.py",
+  "key": "solutions/31_fixed.py",
+  "result": "6.0",
+  "page": "book/ch04.md | Workshop 31 | PDF page 130"
+ },
+ {
+  "day": 156,
+  "lesson": "The chain rule by hand",
+  "task": "Predict",
+  "instructions": "A model connects many small calculations. The chain rule multiplies the local rates of change along one path. Where paths meet, their contributions add. Work backward from a single loss. This gives the gradient, one derivative for every adjustable number.",
+  "path": "examples/32_example.py",
+  "key": "examples/32_example.py",
+  "result": "7.0 4.0 12.0 4.0",
+  "page": "book/ch04.md | Workshop 32 | PDF page 132"
+ },
+ {
+  "day": 157,
+  "lesson": "The chain rule by hand",
+  "task": "Explain",
+  "instructions": "Prediction is seven and loss is four. Raising the prediction by a small amount changes loss at rate four. Changing w by one unit changes prediction by three. The combined local rate is twelve. The bias b adds directly, so its rate is four.",
+  "path": "examples/32_example.py",
+  "key": "examples/32_example.py",
+  "result": "7.0 4.0 12.0 4.0",
+  "page": "book/ch04.md | Workshop 32 | PDF page 132"
+ },
+ {
+  "day": 158,
+  "lesson": "The chain rule by hand",
+  "task": "Change",
+  "instructions": "Put x at zero. Which parameter can still receive a nonzero gradient?",
+  "path": "examples/32_example.py",
+  "key": "solutions/32_changed.py",
+  "result": "1.0 16.0 -0.0 -8.0",
+  "page": "book/ch04.md | Workshop 32 | PDF page 133"
+ },
+ {
+  "day": 159,
+  "lesson": "The chain rule by hand",
+  "task": "Build",
+  "instructions": "Using the original example, update both w and b once at rate 0.02. Compute both changes from the same old error. Print the new squared error.",
+  "path": "examples/32_example.py",
+  "key": "solutions/32_answer.py",
+  "result": "1.44",
+  "page": "book/ch04.md | Workshop 32 | PDF page 133"
+ },
+ {
+  "day": 160,
+  "lesson": "The chain rule by hand",
+  "task": "Repair",
+  "instructions": "Calculate the weight derivative for prediction equal to w times x.",
+  "path": "debug/32_broken.py",
+  "key": "solutions/32_fixed.py",
+  "result": "8.0",
+  "page": "book/ch04.md | Workshop 32 | PDF page 133"
+ },
+ {
+  "day": 161,
+  "lesson": "A fair first comparison",
+  "task": "Predict",
+  "instructions": "Supervised learning uses examples with known answers. A feature is information available at decision time. A target is what we want to predict. Fit on training data, choose settings on development data and reserve test data for the final report. Start with a simple baseline to learn what is easy.",
+  "path": "examples/33_example.py",
+  "key": "examples/33_example.py",
+  "result": "fix 1 3",
+  "page": "book/ch05.md | Workshop 33 | PDF page 140"
+ },
+ {
+  "day": 162,
+  "lesson": "A fair first comparison",
+  "task": "Explain",
+  "instructions": "Counter maps labels to frequencies. most_common returns pairs of label and count. The two indexes pick the first pair and then its label. The baseline predicts the same answer for every request. It never reads a development label when choosing the prediction.",
+  "path": "examples/33_example.py",
+  "key": "examples/33_example.py",
+  "result": "fix 1 3",
+  "page": "book/ch05.md | Workshop 33 | PDF page 140"
+ },
+ {
+  "day": 163,
+  "lesson": "A fair first comparison",
+  "task": "Change",
+  "instructions": "Change the first two training labels to ask. Keep dev fixed.",
+  "path": "examples/33_example.py",
+  "key": "solutions/33_changed.py",
+  "result": "ask 2 3",
+  "page": "book/ch05.md | Workshop 33 | PDF page 141"
+ },
+ {
+  "day": 164,
+  "lesson": "A fair first comparison",
+  "task": "Build",
+  "instructions": "For actual times 3, 6 and 9, predict 5 every time. Calculate mean absolute error, the average size of a miss regardless of its direction.",
+  "path": "examples/33_example.py",
+  "key": "solutions/33_answer.py",
+  "result": "[2, 1, 4] 2.333",
+  "page": "book/ch05.md | Workshop 33 | PDF page 141"
+ },
+ {
+  "day": 165,
+  "lesson": "A fair first comparison",
+  "task": "Repair",
+  "instructions": "Fit the majority baseline using training labels alone.",
+  "path": "debug/33_broken.py",
+  "key": "solutions/33_fixed.py",
+  "result": "[('a', 2)]",
+  "page": "book/ch05.md | Workshop 33 | PDF page 141"
+ },
+ {
+  "day": 166,
+  "lesson": "Fitting a straight line",
+  "task": "Predict",
+  "instructions": "Regression predicts a number. For a line through zero, one weight controls the slope. Measure each difference between prediction and target, square it and average the squares. Gradient descent repeatedly subtracts a small multiple of the derivative. Each step uses the current errors.",
+  "path": "examples/34_example.py",
+  "key": "examples/34_example.py",
+  "result": "1.987 7.948",
+  "page": "book/ch05.md | Workshop 34 | PDF page 143"
+ },
+ {
+  "day": 167,
+  "lesson": "Fitting a straight line",
+  "task": "Explain",
+  "instructions": "At zero the three errors are minus two, minus four and minus six. Their gradient contributions add to minus 56. Dividing by three and subtracting five percent of that value raises w to about 0.933. The final print predicts a value outside the three training inputs.",
+  "path": "examples/34_example.py",
+  "key": "examples/34_example.py",
+  "result": "1.987 7.948",
+  "page": "book/ch05.md | Workshop 34 | PDF page 143"
+ },
+ {
+  "day": 168,
+  "lesson": "Fitting a straight line",
+  "task": "Change",
+  "instructions": "Allow just one update to check the hand calculation.",
+  "path": "examples/34_example.py",
+  "key": "solutions/34_changed.py",
+  "result": "0.933 3.733",
+  "page": "book/ch05.md | Workshop 34 | PDF page 144"
+ },
+ {
+  "day": 169,
+  "lesson": "Fitting a straight line",
+  "task": "Build",
+  "instructions": "Fit a constant bias to targets 3, 5 and 7. Start at zero. Use the average derivative of squared error and a rate of 0.25 for ten steps.",
+  "path": "examples/34_example.py",
+  "key": "solutions/34_answer.py",
+  "result": "4.995",
+  "page": "book/ch05.md | Workshop 34 | PDF page 144"
+ },
+ {
+  "day": 170,
+  "lesson": "Fitting a straight line",
+  "task": "Repair",
+  "instructions": "A positive error with positive input should reduce the weight.",
+  "path": "debug/34_broken.py",
+  "key": "solutions/34_fixed.py",
+  "result": "1.82",
+  "page": "book/ch05.md | Workshop 34 | PDF page 144"
+ },
+ {
+  "day": 171,
+  "lesson": "Turning a score into a decision",
+  "task": "Predict",
+  "instructions": "Binary classification has two possible answers. Logistic regression maps a linear score through the sigmoid curve. Its output lies between zero and one. A threshold turns that value into a choice. The weight changes the slope and the bias moves the decision boundary.",
+  "path": "examples/35_example.py",
+  "key": "examples/35_example.py",
+  "result": "1 0.182 False\n2 0.5 True\n3 0.818 True",
+  "page": "book/ch05.md | Workshop 35 | PDF page 146"
+ },
+ {
+  "day": 172,
+  "lesson": "Turning a score into a decision",
+  "task": "Explain",
+  "instructions": "At two the score is zero. exp of zero is one, giving a probability of one half. At one the score is negative. At three it is positive. The rule includes equality, so the middle example goes to the positive class.",
+  "path": "examples/35_example.py",
+  "key": "examples/35_example.py",
+  "result": "1 0.182 False\n2 0.5 True\n3 0.818 True",
+  "page": "book/ch05.md | Workshop 35 | PDF page 146"
+ },
+ {
+  "day": 173,
+  "lesson": "Turning a score into a decision",
+  "task": "Change",
+  "instructions": "Raise the decision threshold to 0.8. Does the model output itself change?",
+  "path": "examples/35_example.py",
+  "key": "solutions/35_changed.py",
+  "result": "1 0.182 False\n2 0.5 False\n3 0.818 True",
+  "page": "book/ch05.md | Workshop 35 | PDF page 147"
+ },
+ {
+  "day": 174,
+  "lesson": "Turning a score into a decision",
+  "task": "Build",
+  "instructions": "Fit one logistic weight for a positive example x equal to two. Start at zero. The derivative of binary cross entropy with respect to the score is p minus the label. Use rate 0.1 for four steps.",
+  "path": "examples/35_example.py",
+  "key": "solutions/35_answer.py",
+  "result": "0.3448",
+  "page": "book/ch05.md | Workshop 35 | PDF page 147"
+ },
+ {
+  "day": 175,
+  "lesson": "Turning a score into a decision",
+  "task": "Repair",
+  "instructions": "A positive score should produce a probability above one half.",
+  "path": "debug/35_broken.py",
+  "key": "solutions/35_fixed.py",
+  "result": "0.881",
+  "page": "book/ch05.md | Workshop 35 | PDF page 147"
+ },
+ {
+  "day": 176,
+  "lesson": "Nearest examples",
+  "task": "Predict",
+  "instructions": "A nearest-neighbor model keeps old cases. At prediction time it finds a case with similar measurements and borrows its label. You must define distance and choose how to handle ties. With one numerical feature, absolute difference is a simple distance.",
+  "path": "examples/36_example.py",
+  "key": "examples/36_example.py",
+  "result": "(2, 'short')",
+  "page": "book/ch05.md | Workshop 36 | PDF page 149"
+ },
+ {
+  "day": 177,
+  "lesson": "Nearest examples",
+  "task": "Explain",
+  "instructions": "Two and six are equally far from four. min keeps the first minimum in iteration order. A change in file order can change a prediction. A vote among several neighbors can reduce sensitivity to one unusual record.",
+  "path": "examples/36_example.py",
+  "key": "examples/36_example.py",
+  "result": "(2, 'short')",
+  "page": "book/ch05.md | Workshop 36 | PDF page 149"
+ },
+ {
+  "day": 178,
+  "lesson": "Nearest examples",
+  "task": "Change",
+  "instructions": "Move the query to seven. Check what happens to the tie.",
+  "path": "examples/36_example.py",
+  "key": "solutions/36_changed.py",
+  "result": "(8, 'long')",
+  "page": "book/ch05.md | Workshop 36 | PDF page 150"
+ },
+ {
+  "day": 179,
+  "lesson": "Nearest examples",
+  "task": "Build",
+  "instructions": "For query [2, 3] calculate squared distance to [0, 4] and [2, 2]. Print the closest row index. Squaring preserves the ranking of nonnegative Euclidean distances.",
+  "path": "examples/36_example.py",
+  "key": "solutions/36_answer.py",
+  "result": "[5, 1] 1",
+  "page": "book/ch05.md | Workshop 36 | PDF page 150"
+ },
+ {
+  "day": 180,
+  "lesson": "Nearest examples",
+  "task": "Repair",
+  "instructions": "Pick the nearest point on either side of the query.",
+  "path": "debug/36_broken.py",
+  "key": "solutions/36_fixed.py",
+  "result": "7",
+  "page": "book/ch05.md | Workshop 36 | PDF page 150"
+ },
+ {
+  "day": 181,
+  "lesson": "How a tree makes one split",
+  "task": "Predict",
+  "instructions": "A decision tree asks questions about features. A stump asks just one. Gini impurity measures how mixed a group is. Subtract the sum of squared class shares from one. A group with one label has impurity zero. Prefer splits with low average impurity weighted by group size.",
+  "path": "examples/37_example.py",
+  "key": "examples/37_example.py",
+  "result": "1 0.333\n2 0.0\n3 0.333",
+  "page": "book/ch05.md | Workshop 37 | PDF page 154"
+ },
+ {
+  "day": 182,
+  "lesson": "How a tree makes one split",
+  "task": "Explain",
+  "instructions": "Imagine rows already sorted by response time. The split after row two separates both labels perfectly. A split after the first row makes a pure left group and a mixed right group. Multiplying by group sizes prevents a tiny pure group from dominating.",
+  "path": "examples/37_example.py",
+  "key": "examples/37_example.py",
+  "result": "1 0.333\n2 0.0\n3 0.333",
+  "page": "book/ch05.md | Workshop 37 | PDF page 154"
+ },
+ {
+  "day": 183,
+  "lesson": "How a tree makes one split",
+  "task": "Change",
+  "instructions": "Swap the middle labels and inspect the best cut.",
+  "path": "examples/37_example.py",
+  "key": "solutions/37_changed.py",
+  "result": "1 0.333\n2 0.5\n3 0.333",
+  "page": "book/ch05.md | Workshop 37 | PDF page 155"
+ },
+ {
+  "day": 184,
+  "lesson": "How a tree makes one split",
+  "task": "Build",
+  "instructions": "Build a stump for times 1, 2, 6 and 9. Split between two and six. Predict slow for values at or above the midpoint. Test the two neighbors and the midpoint.",
+  "path": "examples/37_example.py",
+  "key": "solutions/37_answer.py",
+  "result": "2 fast\n4 slow\n6 slow",
+  "page": "book/ch05.md | Workshop 37 | PDF page 155"
+ },
+ {
+  "day": 185,
+  "lesson": "How a tree makes one split",
+  "task": "Repair",
+  "instructions": "Combine the impurities of groups of sizes one and nine.",
+  "path": "debug/37_broken.py",
+  "key": "solutions/37_fixed.py",
+  "result": "0.36",
+  "page": "book/ch05.md | Workshop 37 | PDF page 155"
+ },
+ {
+  "day": 186,
+  "lesson": "Precision, recall and missed cases",
+  "task": "Predict",
+  "instructions": "A repair alert is a positive prediction. A true positive is a correct alert. A false positive wastes review time. A false negative misses a repair. Precision asks what share of alerts were right. Recall asks what share of actual repairs you found.",
+  "path": "examples/38_example.py",
+  "key": "examples/38_example.py",
+  "result": "2 0.67 0.67",
+  "page": "book/ch05.md | Workshop 38 | PDF page 157"
+ },
+ {
+  "day": 187,
+  "lesson": "Precision, recall and missed cases",
+  "task": "Explain",
+  "instructions": "The first and third cases are true positives. The fourth is an extra alert. The second is a missed repair. Both fractions happen to equal two thirds. Their denominators measure different groups, even when the numbers happen to match.",
+  "path": "examples/38_example.py",
+  "key": "examples/38_example.py",
+  "result": "2 0.67 0.67",
+  "page": "book/ch05.md | Workshop 38 | PDF page 157"
+ },
+ {
+  "day": 188,
+  "lesson": "Precision, recall and missed cases",
+  "task": "Change",
+  "instructions": "Remove the false alert while keeping both true alerts.",
+  "path": "examples/38_example.py",
+  "key": "solutions/38_changed.py",
+  "result": "2 1.0 0.67",
+  "page": "book/ch05.md | Workshop 38 | PDF page 158"
+ },
+ {
+  "day": 189,
+  "lesson": "Precision, recall and missed cases",
+  "task": "Build",
+  "instructions": "Write a safe ratio that returns None for an empty denominator. Compute precision and recall when no alerts are sent and three repairs were needed.",
+  "path": "examples/38_example.py",
+  "key": "solutions/38_answer.py",
+  "result": "None 0.0",
+  "page": "book/ch05.md | Workshop 38 | PDF page 158"
+ },
+ {
+  "day": 190,
+  "lesson": "Precision, recall and missed cases",
+  "task": "Repair",
+  "instructions": "Compute recall for two correct alerts, five total alerts and eight real incidents.",
+  "path": "debug/38_broken.py",
+  "key": "solutions/38_fixed.py",
+  "result": "0.25",
+  "page": "book/ch05.md | Workshop 38 | PDF page 158"
+ },
+ {
+  "day": 191,
+  "lesson": "Finding groups without labels",
+  "task": "Predict",
+  "instructions": "Clustering looks for structure without target labels. K-means alternates two operations. Assign each point to the closest center. Move each center to the mean of its assigned points. Here two initial centers divide a line of request times.",
+  "path": "examples/39_example.py",
+  "key": "examples/39_example.py",
+  "result": "[2.0, 9.0]",
+  "page": "book/ch05.md | Workshop 39 | PDF page 160"
+ },
+ {
+  "day": 192,
+  "lesson": "Finding groups without labels",
+  "task": "Explain",
+  "instructions": "The first center receives one and three. Its new position is two. The second receives eight and ten and moves to nine. Another pass would make the same assignments. A cluster number has no automatic meaning such as urgent or safe.",
+  "path": "examples/39_example.py",
+  "key": "examples/39_example.py",
+  "result": "[2.0, 9.0]",
+  "page": "book/ch05.md | Workshop 39 | PDF page 160"
+ },
+ {
+  "day": 193,
+  "lesson": "Finding groups without labels",
+  "task": "Change",
+  "instructions": "Move the point at three to six. Work out its new group first.",
+  "path": "examples/39_example.py",
+  "key": "solutions/39_changed.py",
+  "result": "[1.0, 8.0]",
+  "page": "book/ch05.md | Workshop 39 | PDF page 161"
+ },
+ {
+  "day": 194,
+  "lesson": "Finding groups without labels",
+  "task": "Build",
+  "instructions": "Calculate the total squared distance of 1, 3, 8 and 10 to their closest centers at 2 and 9. Compare with a single center at 5.5.",
+  "path": "examples/39_example.py",
+  "key": "solutions/39_answer.py",
+  "result": "4\n53.0",
+  "page": "book/ch05.md | Workshop 39 | PDF page 161"
+ },
+ {
+  "day": 195,
+  "lesson": "Finding groups without labels",
+  "task": "Repair",
+  "instructions": "Move a center to the mean of the points assigned to it.",
+  "path": "debug/39_broken.py",
+  "key": "solutions/39_fixed.py",
+  "result": "2.0",
+  "page": "book/ch05.md | Workshop 39 | PDF page 161"
+ },
+ {
+  "day": 196,
+  "lesson": "Choosing a model without peeking",
+  "task": "Predict",
+  "instructions": "Underfitting happens when a model misses simple structure. Overfitting happens when it learns details that fail to transfer to fresh examples. Track training and development loss together. Pick the rule for selecting a model before you open test results.",
+  "path": "examples/40_example.py",
+  "key": "examples/40_example.py",
+  "result": "2 0.7",
+  "page": "book/ch05.md | Workshop 40 | PDF page 163"
+ },
+ {
+  "day": 197,
+  "lesson": "Choosing a model without peeking",
+  "task": "Explain",
+  "instructions": "Each tuple holds a step, training loss and development loss. Step three wins on training loss. Step two wins on development loss. A growing gap is a warning. It may also reflect a difficult development set, so inspect individual examples before diagnosing a cause.",
+  "path": "examples/40_example.py",
+  "key": "examples/40_example.py",
+  "result": "2 0.7",
+  "page": "book/ch05.md | Workshop 40 | PDF page 163"
+ },
+ {
+  "day": 198,
+  "lesson": "Choosing a model without peeking",
+  "task": "Change",
+  "instructions": "Let the third development loss improve to 0.65.",
+  "path": "examples/40_example.py",
+  "key": "solutions/40_changed.py",
+  "result": "3 0.65",
+  "page": "book/ch05.md | Workshop 40 | PDF page 164"
+ },
+ {
+  "day": 199,
+  "lesson": "Choosing a model without peeking",
+  "task": "Build",
+  "instructions": "Collect three validation scores from separate runs. Print the mean and the range. With scores 0.71, 0.73 and 0.66, could a gain of 0.01 be ordinary variation?",
+  "path": "examples/40_example.py",
+  "key": "solutions/40_answer.py",
+  "result": "0.7\n0.07",
+  "page": "book/ch05.md | Workshop 40 | PDF page 164"
+ },
+ {
+  "day": 200,
+  "lesson": "Choosing a model without peeking",
+  "task": "Repair",
+  "instructions": "Choose a checkpoint by development loss in column three.",
+  "path": "debug/40_broken.py",
+  "key": "solutions/40_fixed.py",
+  "result": "1",
+  "page": "book/ch05.md | Workshop 40 | PDF page 164"
+ },
+ {
+  "day": 201,
+  "lesson": "Tensors and dimensions",
+  "task": "Predict",
+  "instructions": "A tensor is an array with a shape, a data type and a device. A scalar has no axes. A vector has one. A batch of messages can have axes for example, position and feature. PyTorch provides tensors and tools to compute derivatives. Begin on the CPU.",
+  "path": "examples/41_example.py",
+  "key": "examples/41_example.py",
+  "result": "(2, 3, 2)\n[6, 7]\n[[2.0, 3.0], [8.0, 9.0]]",
+  "page": "book/ch06.md | Workshop 41 | PDF page 171"
+ },
+ {
+  "day": 202,
+  "lesson": "Tensors and dimensions",
+  "task": "Explain",
+  "instructions": "arange creates integers zero through eleven. reshape groups them without changing their order. The first position of example one contains six and seven. Averaging over dimension one removes the position axis. float converts the integers before the mean.",
+  "path": "examples/41_example.py",
+  "key": "examples/41_example.py",
+  "result": "(2, 3, 2)\n[6, 7]\n[[2.0, 3.0], [8.0, 9.0]]",
+  "page": "book/ch06.md | Workshop 41 | PDF page 171"
+ },
+ {
+  "day": 203,
+  "lesson": "Tensors and dimensions",
+  "task": "Change",
+  "instructions": "Average over features instead. Which two axes remain?",
+  "path": "examples/41_example.py",
+  "key": "solutions/41_changed.py",
+  "result": "(2, 3, 2)\n[6, 7]\n[[0.5, 2.5, 4.5], [6.5, 8.5, 10.5]]",
+  "page": "book/ch06.md | Workshop 41 | PDF page 172"
+ },
+ {
+  "day": 204,
+  "lesson": "Tensors and dimensions",
+  "task": "Build",
+  "instructions": "Create a batch of three rows with four features each. Select the final column and compute its sum. Use the colon to select every row.",
+  "path": "examples/41_example.py",
+  "key": "solutions/41_answer.py",
+  "result": "[3, 7, 11] 21",
+  "page": "book/ch06.md | Workshop 41 | PDF page 172"
+ },
+ {
+  "day": 205,
+  "lesson": "Tensors and dimensions",
+  "task": "Repair",
+  "instructions": "Average each row independently.",
+  "path": "debug/41_broken.py",
+  "key": "solutions/41_fixed.py",
+  "result": "[2.0, 7.0]",
+  "page": "book/ch06.md | Workshop 41 | PDF page 172"
+ },
+ {
+  "day": 206,
+  "lesson": "A neuron and its switch",
+  "task": "Predict",
+  "instructions": "One artificial neuron computes a weighted sum plus a bias. An activation function bends the result. ReLU returns zero for negative inputs and keeps positive inputs. Without a nonlinear operation, a stack of ordinary linear maps with biases can still be described by one affine map.",
+  "path": "examples/42_example.py",
+  "key": "examples/42_example.py",
+  "result": "[-3.0, 4.0]\n[0.0, 4.0]",
+  "page": "book/ch06.md | Workshop 42 | PDF page 174"
+ },
+ {
+  "day": 207,
+  "lesson": "A neuron and its switch",
+  "task": "Explain",
+  "instructions": "The first row gives minus two minus two plus one. Its output becomes zero. The second gives four minus one plus one and passes through. We use the same weights for both examples. During training, a negative ReLU input gets a zero derivative through this path.",
+  "path": "examples/42_example.py",
+  "key": "examples/42_example.py",
+  "result": "[-3.0, 4.0]\n[0.0, 4.0]",
+  "page": "book/ch06.md | Workshop 42 | PDF page 174"
+ },
+ {
+  "day": 208,
+  "lesson": "A neuron and its switch",
+  "task": "Change",
+  "instructions": "Remove the bias contribution by changing one to zero.",
+  "path": "examples/42_example.py",
+  "key": "solutions/42_changed.py",
+  "result": "[-4.0, 3.0]\n[0.0, 3.0]",
+  "page": "book/ch06.md | Workshop 42 | PDF page 175"
+ },
+ {
+  "day": 209,
+  "lesson": "A neuron and its switch",
+  "task": "Build",
+  "instructions": "Use two columns of weights to turn the inputs minus two and three into their positive and negative parts. The first column multiplies by one and the second by minus one.",
+  "path": "examples/42_example.py",
+  "key": "solutions/42_answer.py",
+  "result": "[[0.0, 2.0], [3.0, 0.0]]",
+  "page": "book/ch06.md | Workshop 42 | PDF page 175"
+ },
+ {
+  "day": 210,
+  "lesson": "A neuron and its switch",
+  "task": "Repair",
+  "instructions": "Apply the bias before the activation.",
+  "path": "debug/42_broken.py",
+  "key": "solutions/42_fixed.py",
+  "result": "0.0",
+  "page": "book/ch06.md | Workshop 42 | PDF page 175"
+ },
+ {
+  "day": 211,
+  "lesson": "Automatic differentiation",
+  "task": "Predict",
+  "instructions": "Autograd remembers operations on tensors that require gradients. The forward pass builds a result. The backward pass applies the chain rule from that result to the original adjustable tensors. A leaf tensor stores its derivative in grad. Ask for a scalar loss first.",
+  "path": "examples/43_example.py",
+  "key": "examples/43_example.py",
+  "result": "4.0 12.0",
+  "page": "book/ch06.md | Workshop 43 | PDF page 177"
+ },
+ {
+  "day": 212,
+  "lesson": "Automatic differentiation",
+  "task": "Explain",
+  "instructions": "This repeats the hand calculation from workshop 32. The number twelve is the derivative of loss with respect to w. item takes a single value out of a tensor for display. Calling item on the loss before backward would leave you with an ordinary number and no graph.",
+  "path": "examples/43_example.py",
+  "key": "examples/43_example.py",
+  "result": "4.0 12.0",
+  "page": "book/ch06.md | Workshop 43 | PDF page 177"
+ },
+ {
+  "day": 213,
+  "lesson": "Automatic differentiation",
+  "task": "Change",
+  "instructions": "Set the weight to the value that gives zero error, using 4/3.",
+  "path": "examples/43_example.py",
+  "key": "solutions/43_changed.py",
+  "result": "0.0 0.0",
+  "page": "book/ch06.md | Workshop 43 | PDF page 178"
+ },
+ {
+  "day": 214,
+  "lesson": "Automatic differentiation",
+  "task": "Build",
+  "instructions": "Use one adjustable number in two terms, its square and three times the number. At two the slopes should add to seven. Check this with autograd.",
+  "path": "examples/43_example.py",
+  "key": "solutions/43_answer.py",
+  "result": "7.0",
+  "page": "book/ch06.md | Workshop 43 | PDF page 178"
+ },
+ {
+  "day": 215,
+  "lesson": "Automatic differentiation",
+  "task": "Repair",
+  "instructions": "The derivative of a square at three should be six on both attempts.",
+  "path": "debug/43_broken.py",
+  "key": "solutions/43_fixed.py",
+  "result": "6.0\n6.0",
+  "page": "book/ch06.md | Workshop 43 | PDF page 178"
+ },
+ {
+  "day": 216,
+  "lesson": "The smallest training loop",
+  "task": "Predict",
+  "instructions": "An optimizer changes parameters using their gradients. Stochastic gradient descent, or SGD, takes a step opposite the gradient. Keep the order visible. Clear old gradients, make a prediction, calculate loss, run backward and update. The next pass uses the new value.",
+  "path": "examples/44_example.py",
+  "key": "examples/44_example.py",
+  "result": "0.6\n1.08\n1.464",
+  "page": "book/ch06.md | Workshop 44 | PDF page 180"
+ },
+ {
+  "day": 217,
+  "lesson": "The smallest training loop",
+  "task": "Explain",
+  "instructions": "Parameter marks a trainable tensor. The optimizer receives a list because most models have many parameters. On the first step the slope is minus six, so the new value is 0.6. The variable loss still describes the value before that update.",
+  "path": "examples/44_example.py",
+  "key": "examples/44_example.py",
+  "result": "0.6\n1.08\n1.464",
+  "page": "book/ch06.md | Workshop 44 | PDF page 180"
+ },
+ {
+  "day": 218,
+  "lesson": "The smallest training loop",
+  "task": "Change",
+  "instructions": "Set the learning rate to 0.5. Predict when this particular quadratic reaches its minimum.",
+  "path": "examples/44_example.py",
+  "key": "solutions/44_changed.py",
+  "result": "3.0\n3.0\n3.0",
+  "page": "book/ch06.md | Workshop 44 | PDF page 181"
+ },
+ {
+  "day": 219,
+  "lesson": "The smallest training loop",
+  "task": "Build",
+  "instructions": "Train a scalar to approach minus one from five. Use rate 0.25 and four updates. Recompute the final loss without building a graph.",
+  "path": "examples/44_example.py",
+  "key": "solutions/44_answer.py",
+  "result": "-0.625 0.140625",
+  "page": "book/ch06.md | Workshop 44 | PDF page 181"
+ },
+ {
+  "day": 220,
+  "lesson": "The smallest training loop",
+  "task": "Repair",
+  "instructions": "Report the loss after a step from zero toward two.",
+  "path": "debug/44_broken.py",
+  "key": "solutions/44_fixed.py",
+  "result": "1.0",
+  "page": "book/ch06.md | Workshop 44 | PDF page 181"
+ },
+ {
+  "day": 221,
+  "lesson": "Hidden layers and an exclusive choice",
+  "task": "Predict",
+  "instructions": "XOR returns one when exactly one of two switches is on. A single straight boundary cannot isolate both opposite corners of the square. Hidden units give us new coordinates. Count the switches and use two ReLU bends to make a peak at one.",
+  "path": "examples/45_example.py",
+  "key": "examples/45_example.py",
+  "result": "[0, 1, 1, 0]",
+  "page": "book/ch06.md | Workshop 45 | PDF page 185"
+ },
+ {
+  "day": 222,
+  "lesson": "Hidden layers and an exclusive choice",
+  "task": "Explain",
+  "instructions": "For a count of zero both hidden values vanish. For one only the first is active. For two the first gives two and twice the second cancels it. These hand-picked weights prove that a hidden layer can represent the rule. Learning useful weights is a different experiment.",
+  "path": "examples/45_example.py",
+  "key": "examples/45_example.py",
+  "result": "[0, 1, 1, 0]",
+  "page": "book/ch06.md | Workshop 45 | PDF page 185"
+ },
+ {
+  "day": 223,
+  "lesson": "Hidden layers and an exclusive choice",
+  "task": "Change",
+  "instructions": "Change the final multiplier to one. Identify the new logic rule.",
+  "path": "examples/45_example.py",
+  "key": "solutions/45_changed.py",
+  "result": "[0, 1, 1, 1]",
+  "page": "book/ch06.md | Workshop 45 | PDF page 186"
+ },
+ {
+  "day": 224,
+  "lesson": "Hidden layers and an exclusive choice",
+  "task": "Build",
+  "instructions": "Construct a network with two inputs, four hidden units, ReLU and one output using nn.Sequential. Count the trainable numbers, including biases. No training is needed yet.",
+  "path": "examples/45_example.py",
+  "key": "solutions/45_answer.py",
+  "result": "17",
+  "page": "book/ch06.md | Workshop 45 | PDF page 186"
+ },
+ {
+  "day": 225,
+  "lesson": "Hidden layers and an exclusive choice",
+  "task": "Repair",
+  "instructions": "Exactly one switch should be on.",
+  "path": "debug/45_broken.py",
+  "key": "solutions/45_fixed.py",
+  "result": "False",
+  "page": "book/ch06.md | Workshop 45 | PDF page 186"
+ },
+ {
+  "day": 226,
+  "lesson": "Batches and class loss",
+  "task": "Predict",
+  "instructions": "A dataset pairs examples with targets. A loader serves small groups called mini-batches. For a classification task the model produces one raw score per class. Cross entropy measures the average negative log probability of the correct labels. Give PyTorch the raw scores and integer target indexes.",
+  "path": "examples/46_example.py",
+  "key": "examples/46_example.py",
+  "result": "0.1269\n[0, 1]",
+  "page": "book/ch06.md | Workshop 46 | PDF page 188"
+ },
+ {
+  "day": 227,
+  "lesson": "Batches and class loss",
+  "task": "Explain",
+  "instructions": "Each row favors the correct class by two. The loss is small and positive. argmax returns the index of the largest score per row. Class zero is a real category. It carries no special meaning until you define a label order.",
+  "path": "examples/46_example.py",
+  "key": "examples/46_example.py",
+  "result": "0.1269\n[0, 1]",
+  "page": "book/ch06.md | Workshop 46 | PDF page 188"
+ },
+ {
+  "day": 228,
+  "lesson": "Batches and class loss",
+  "task": "Change",
+  "instructions": "Reverse the two target indexes without changing either score.",
+  "path": "examples/46_example.py",
+  "key": "solutions/46_changed.py",
+  "result": "2.1269\n[0, 1]",
+  "page": "book/ch06.md | Workshop 46 | PDF page 189"
+ },
+ {
+  "day": 229,
+  "lesson": "Batches and class loss",
+  "task": "Build",
+  "instructions": "Use a TensorDataset of five IDs and their squares. Read it in order with batch size two. Print the examples in the final smaller batch as well.",
+  "path": "examples/46_example.py",
+  "key": "solutions/46_answer.py",
+  "result": "[0, 1] [0, 1]\n[2, 3] [4, 9]\n[4] [16]",
+  "page": "book/ch06.md | Workshop 46 | PDF page 189"
+ },
+ {
+  "day": 230,
+  "lesson": "Batches and class loss",
+  "task": "Repair",
+  "instructions": "Find one winning class per example.",
+  "path": "debug/46_broken.py",
+  "key": "solutions/46_fixed.py",
+  "result": "[0, 1]",
+  "page": "book/ch06.md | Workshop 46 | PDF page 189"
+ },
+ {
+  "day": 231,
+  "lesson": "Training mode and evaluation mode",
+  "task": "Predict",
+  "instructions": "Dropout randomly hides some activations during training. It can reduce dependence on one feature. During evaluation it passes values through. The eval method sets the behavior of layers. A no_grad block separately prevents recording operations for backward. Use both when scoring a held-out set.",
+  "path": "examples/47_example.py",
+  "key": "examples/47_example.py",
+  "result": "False True\n[1.0, 1.0, 1.0, 1.0] False",
+  "page": "book/ch06.md | Workshop 47 | PDF page 191"
+ },
+ {
+  "day": 232,
+  "lesson": "Training mode and evaluation mode",
+  "task": "Explain",
+  "instructions": "Adding zero forces a new result even when dropout returns its input. A layer can be in evaluation mode while PyTorch still records gradients. This is useful when studying input sensitivity. A training loop that forgets to call train after evaluation can silently leave dropout disabled for the rest of the run.",
+  "path": "examples/47_example.py",
+  "key": "examples/47_example.py",
+  "result": "False True\n[1.0, 1.0, 1.0, 1.0] False",
+  "page": "book/ch06.md | Workshop 47 | PDF page 191"
+ },
+ {
+  "day": 233,
+  "lesson": "Training mode and evaluation mode",
+  "task": "Change",
+  "instructions": "Change the input so recording gradients is unnecessary even outside no_grad.",
+  "path": "examples/47_example.py",
+  "key": "solutions/47_changed.py",
+  "result": "False False\n[1.0, 1.0, 1.0, 1.0] False",
+  "page": "book/ch06.md | Workshop 47 | PDF page 192"
+ },
+ {
+  "day": 234,
+  "lesson": "Training mode and evaluation mode",
+  "task": "Build",
+  "instructions": "Make a Linear layer with three inputs and two outputs. Switch it to evaluation mode, score a batch of five zero rows without gradient recording, then restore training mode. Print shape and mode.",
+  "path": "examples/47_example.py",
+  "key": "solutions/47_answer.py",
+  "result": "(5, 2) True",
+  "page": "book/ch06.md | Workshop 47 | PDF page 192"
+ },
+ {
+  "day": 235,
+  "lesson": "Training mode and evaluation mode",
+  "task": "Repair",
+  "instructions": "A layer should be ready for scoring after setup.",
+  "path": "debug/47_broken.py",
+  "key": "solutions/47_fixed.py",
+  "result": "False",
+  "page": "book/ch06.md | Workshop 47 | PDF page 192"
+ },
+ {
+  "day": 236,
+  "lesson": "What is a token?",
+  "task": "Predict",
+  "instructions": "A token is one unit a model reads or predicts. It might be a word, a word fragment or a byte. Python represents a string as Unicode text. UTF-8 encodes that text into bytes with values from zero through 255. One visible letter may need several bytes.",
+  "path": "examples/48_example.py",
+  "key": "examples/48_example.py",
+  "result": "4 5\n[99, 97, 102, 195, 169]\ncafé",
+  "page": "book/ch07.md | Workshop 48 | PDF page 199"
+ },
+ {
+  "day": 237,
+  "lesson": "What is a token?",
+  "task": "Explain",
+  "instructions": "The last letter uses two bytes. Our byte model has a fixed vocabulary of 256 values. Every valid UTF-8 document can be represented without a new vocabulary entry. The trade-off is that a fixed context may cover fewer words than a tokenizer with common word fragments.",
+  "path": "examples/48_example.py",
+  "key": "examples/48_example.py",
+  "result": "4 5\n[99, 97, 102, 195, 169]\ncafé",
+  "page": "book/ch07.md | Workshop 48 | PDF page 199"
+ },
+ {
+  "day": 238,
+  "lesson": "What is a token?",
+  "task": "Change",
+  "instructions": "Replace the accented letter with plain e. Compare both lengths.",
+  "path": "examples/48_example.py",
+  "key": "solutions/48_changed.py",
+  "result": "4 4\n[99, 97, 102, 101]\ncafe",
+  "page": "book/ch07.md | Workshop 48 | PDF page 200"
+ },
+ {
+  "day": 239,
+  "lesson": "What is a token?",
+  "task": "Build",
+  "instructions": "Encode the word café, discard the last byte and decode with errors set to replace. Use ascii to display the damaged text as an escape sequence. Print the valid prefix separately. What information is lost?",
+  "path": "examples/48_example.py",
+  "key": "solutions/48_answer.py",
+  "result": "'caf\\ufffd'\ncaf",
+  "page": "book/ch07.md | Workshop 48 | PDF page 200"
+ },
+ {
+  "day": 240,
+  "lesson": "What is a token?",
+  "task": "Repair",
+  "instructions": "Report the UTF-8 storage size of café in bytes.",
+  "path": "debug/48_broken.py",
+  "key": "solutions/48_fixed.py",
+  "result": "5",
+  "page": "book/ch07.md | Workshop 48 | PDF page 200"
+ },
+ {
+  "day": 241,
+  "lesson": "A vocabulary built on training data",
+  "task": "Predict",
+  "instructions": "A vocabulary maps known tokens to integers. A word model needs a rule for unseen words. Reserve zero for unknown items and assign deterministic IDs to the training words. The ID is an address. A higher number does not make a word more important.",
+  "path": "examples/49_example.py",
+  "key": "examples/49_example.py",
+  "result": "{'<unk>': 0, 'chart': 1, 'fix': 2, 'form': 3}\n[2, 0]",
+  "page": "book/ch07.md | Workshop 49 | PDF page 202"
+ },
+ {
+  "day": 242,
+  "lesson": "A vocabulary built on training data",
+  "task": "Explain",
+  "instructions": "Sorting gives chart the first real ID. The word menu never appeared in training. Its zero records missing coverage. Building the mapping again on a new file could change every old meaning. Save it and use the same mapping at prediction time.",
+  "path": "examples/49_example.py",
+  "key": "examples/49_example.py",
+  "result": "{'<unk>': 0, 'chart': 1, 'fix': 2, 'form': 3}\n[2, 0]",
+  "page": "book/ch07.md | Workshop 49 | PDF page 202"
+ },
+ {
+  "day": 243,
+  "lesson": "A vocabulary built on training data",
+  "task": "Change",
+  "instructions": "Replace menu with chart and trace the lookup.",
+  "path": "examples/49_example.py",
+  "key": "solutions/49_changed.py",
+  "result": "{'<unk>': 0, 'chart': 1, 'fix': 2, 'form': 3}\n[2, 1]",
+  "page": "book/ch07.md | Workshop 49 | PDF page 203"
+ },
+ {
+  "day": 244,
+  "lesson": "A vocabulary built on training data",
+  "task": "Build",
+  "instructions": "Build an inverse dictionary from cat mapped to 1 and dog mapped to 2. Decode the list [2, 1, 4]. Show a question mark for any missing ID.",
+  "path": "examples/49_example.py",
+  "key": "solutions/49_answer.py",
+  "result": "dog cat ?",
+  "page": "book/ch07.md | Workshop 49 | PDF page 203"
+ },
+ {
+  "day": 245,
+  "lesson": "A vocabulary built on training data",
+  "task": "Repair",
+  "instructions": "Keep the order that existed when the model was trained.",
+  "path": "debug/49_broken.py",
+  "key": "solutions/49_fixed.py",
+  "result": "test",
+  "page": "book/ch07.md | Workshop 49 | PDF page 203"
+ },
+ {
+  "day": 246,
+  "lesson": "Joining frequent neighbors",
+  "task": "Predict",
+  "instructions": "Byte pair encoding starts with small units and learns frequent neighboring pairs. Count candidate pairs, choose one using a stable tie rule, then replace non-overlapping occurrences. Repeat on the new sequence. The following character example teaches one merge. Real encoders also store the ordered merge rules.",
+  "path": "examples/50_example.py",
+  "key": "examples/50_example.py",
+  "result": "('a', 'n') 2\nbXXa",
+  "page": "book/ch07.md | Workshop 50 | PDF page 205"
+ },
+ {
+  "day": 247,
+  "lesson": "Joining frequent neighbors",
+  "task": "Explain",
+  "instructions": "The slice starts one position later so zip produces adjacent pairs. A lambda is a small unnamed function. Its key puts larger counts first using a negative sign, then breaks ties by spelling. The printed X is only a visible marker for the learned pair.",
+  "path": "examples/50_example.py",
+  "key": "examples/50_example.py",
+  "result": "('a', 'n') 2\nbXXa",
+  "page": "book/ch07.md | Workshop 50 | PDF page 205"
+ },
+ {
+  "day": 248,
+  "lesson": "Joining frequent neighbors",
+  "task": "Change",
+  "instructions": "Use aaaa. Compare the count of overlapping pairs with the number of merged units.",
+  "path": "examples/50_example.py",
+  "key": "solutions/50_changed.py",
+  "result": "('a', 'a') 3\nXX",
+  "page": "book/ch07.md | Workshop 50 | PDF page 206"
+ },
+ {
+  "day": 249,
+  "lesson": "Joining frequent neighbors",
+  "task": "Build",
+  "instructions": "Merge adjacent a and b tokens in a token list. A successful match consumes two old positions. Leave a trailing single a alone. Keep the merged token as the string ab.",
+  "path": "examples/50_example.py",
+  "key": "solutions/50_answer.py",
+  "result": "['ab', 'ab', 'a']",
+  "page": "book/ch07.md | Workshop 50 | PDF page 206"
+ },
+ {
+  "day": 250,
+  "lesson": "Joining frequent neighbors",
+  "task": "Repair",
+  "instructions": "Count every adjacent pair in four equal letters.",
+  "path": "debug/50_broken.py",
+  "key": "solutions/50_fixed.py",
+  "result": "3",
+  "page": "book/ch07.md | Workshop 50 | PDF page 206"
+ },
+ {
+  "day": 251,
+  "lesson": "Predicting the next symbol",
+  "task": "Predict",
+  "instructions": "A language model assigns probabilities to what comes next. A bigram model uses just the previous token. Count the pairs in a training string, then look at all pairs starting with one chosen symbol. This gives a simple baseline for a neural model.",
+  "path": "examples/51_example.py",
+  "key": "examples/51_example.py",
+  "result": "{'b': 1, 'c': 1}\n2",
+  "page": "book/ch07.md | Workshop 51 | PDF page 208"
+ },
+ {
+  "day": 252,
+  "lesson": "Predicting the next symbol",
+  "task": "Explain",
+  "instructions": "The first a leads to b and the second leads to c. The final a has no next token here. There are two observed transitions out of a. To learn that a document can finish, add an explicit end marker before counting.",
+  "path": "examples/51_example.py",
+  "key": "examples/51_example.py",
+  "result": "{'b': 1, 'c': 1}\n2",
+  "page": "book/ch07.md | Workshop 51 | PDF page 208"
+ },
+ {
+  "day": 253,
+  "lesson": "Predicting the next symbol",
+  "task": "Change",
+  "instructions": "Append an exclamation mark as an end marker.",
+  "path": "examples/51_example.py",
+  "key": "solutions/51_changed.py",
+  "result": "{'b': 1, 'c': 1, '!': 1}\n3",
+  "page": "book/ch07.md | Workshop 51 | PDF page 209"
+ },
+ {
+  "day": 254,
+  "lesson": "Predicting the next symbol",
+  "task": "Build",
+  "instructions": "Use possible next tokens b, c and d. The observed counts are two, one and zero. Add one to each count and print the probability of each token.",
+  "path": "examples/51_example.py",
+  "key": "solutions/51_answer.py",
+  "result": "b 0.5\nc 0.333\nd 0.167",
+  "page": "book/ch07.md | Workshop 51 | PDF page 209"
+ },
+ {
+  "day": 255,
+  "lesson": "Predicting the next symbol",
+  "task": "Repair",
+  "instructions": "Estimate the share of transitions out of a that lead to b.",
+  "path": "debug/51_broken.py",
+  "key": "solutions/51_fixed.py",
+  "result": "0.5",
+  "page": "book/ch07.md | Workshop 51 | PDF page 209"
+ },
+ {
+  "day": 256,
+  "lesson": "Windows and prediction targets",
+  "task": "Predict",
+  "instructions": "A causal model trains on a sequence by predicting the next item at each position. Make one window with an extra token. Remove the last token for the input and the first token for the answer. This one-position shift is the heart of the training data pipeline.",
+  "path": "examples/52_example.py",
+  "key": "examples/52_example.py",
+  "result": "[5, 8, 3] [8, 3, 1]\n[8, 3, 1] [3, 1, 9]",
+  "page": "book/ch07.md | Workshop 52 | PDF page 213"
+ },
+ {
+  "day": 257,
+  "lesson": "Windows and prediction targets",
+  "task": "Explain",
+  "instructions": "The first input is five, eight, three. Its targets are eight, three, one. The second row overlaps the first. If you split windows at random after making them, most of a test window might already appear in training. Split documents before making windows.",
+  "path": "examples/52_example.py",
+  "key": "examples/52_example.py",
+  "result": "[5, 8, 3] [8, 3, 1]\n[8, 3, 1] [3, 1, 9]",
+  "page": "book/ch07.md | Workshop 52 | PDF page 213"
+ },
+ {
+  "day": 258,
+  "lesson": "Windows and prediction targets",
+  "task": "Change",
+  "instructions": "Use a width of four. Count windows before running.",
+  "path": "examples/52_example.py",
+  "key": "solutions/52_changed.py",
+  "result": "[5, 8, 3, 1] [8, 3, 1, 9]",
+  "page": "book/ch07.md | Workshop 52 | PDF page 214"
+ },
+ {
+  "day": 259,
+  "lesson": "Windows and prediction targets",
+  "task": "Build",
+  "instructions": "Build all input and target pairs of width two from the word train. Confirm the last target ends at n.",
+  "path": "examples/52_example.py",
+  "key": "solutions/52_answer.py",
+  "result": "[('tr', 'ra'), ('ra', 'ai'), ('ai', 'in')]",
+  "page": "book/ch07.md | Workshop 52 | PDF page 214"
+ },
+ {
+  "day": 260,
+  "lesson": "Windows and prediction targets",
+  "task": "Repair",
+  "instructions": "Create a target for every input character in abc.",
+  "path": "debug/52_broken.py",
+  "key": "solutions/52_fixed.py",
+  "result": "abc bcd",
+  "page": "book/ch07.md | Workshop 52 | PDF page 214"
+ },
+ {
+  "day": 261,
+  "lesson": "Embedding tables",
+  "task": "Predict",
+  "instructions": "An embedding table gives each ID a trainable vector. Gathering a row by index is cheaper than building a long vector of zeros with one entry set to one. Repeated IDs use the same row. Gradients from all those uses contribute to its update.",
+  "path": "examples/53_example.py",
+  "key": "examples/53_example.py",
+  "result": "[[3.0, 4.0], [1.0, 0.0], [3.0, 4.0]]\n(3, 2)",
+  "page": "book/ch07.md | Workshop 53 | PDF page 216"
+ },
+ {
+  "day": 262,
+  "lesson": "Embedding tables",
+  "task": "Explain",
+  "instructions": "Each ID becomes two features. The two copies of ID two receive identical vectors. No position is stored yet. A later layer can add a separate position vector so the first and third copies can be treated differently.",
+  "path": "examples/53_example.py",
+  "key": "examples/53_example.py",
+  "result": "[[3.0, 4.0], [1.0, 0.0], [3.0, 4.0]]\n(3, 2)",
+  "page": "book/ch07.md | Workshop 53 | PDF page 216"
+ },
+ {
+  "day": 263,
+  "lesson": "Embedding tables",
+  "task": "Change",
+  "instructions": "Replace the middle token by ID one. Which row stays unchanged?",
+  "path": "examples/53_example.py",
+  "key": "solutions/53_changed.py",
+  "result": "[[3.0, 4.0], [0.0, 2.0], [3.0, 4.0]]\n(3, 2)",
+  "page": "book/ch07.md | Workshop 53 | PDF page 217"
+ },
+ {
+  "day": 264,
+  "lesson": "Embedding tables",
+  "task": "Build",
+  "instructions": "Construct an embedding for 256 bytes with width 32. Pass a batch of two sequences of three IDs. Print the output shape and the table size in numbers.",
+  "path": "examples/53_example.py",
+  "key": "solutions/53_answer.py",
+  "result": "(2, 3, 32)\n8192",
+  "page": "book/ch07.md | Workshop 53 | PDF page 217"
+ },
+ {
+  "day": 265,
+  "lesson": "Embedding tables",
+  "task": "Repair",
+  "instructions": "Two occurrences of token two should give two copies of row two.",
+  "path": "debug/53_broken.py",
+  "key": "solutions/53_fixed.py",
+  "result": "[[4, 5], [4, 5]]",
+  "page": "book/ch07.md | Workshop 53 | PDF page 217"
+ },
+ {
+  "day": 266,
+  "lesson": "Memory across positions",
+  "task": "Predict",
+  "instructions": "A recurrent model passes a hidden state from one position to the next. Start with a single number. Keep half the previous state and add the new input. The state becomes a weighted summary of the past. A learned recurrent layer can use matrices and nonlinear gates instead.",
+  "path": "examples/54_example.py",
+  "key": "examples/54_example.py",
+  "result": "1.0\n0.5\n0.25\n0.125",
+  "page": "book/ch07.md | Workshop 54 | PDF page 219"
+ },
+ {
+  "day": 267,
+  "lesson": "Memory across positions",
+  "task": "Explain",
+  "instructions": "The first input leaves a trace that halves at each step. A backward signal through the same repeated multiplication also shrinks. An LSTM or GRU uses learned gates to control what to keep or replace. Attention offers a direct path to earlier visible positions.",
+  "path": "examples/54_example.py",
+  "key": "examples/54_example.py",
+  "result": "1.0\n0.5\n0.25\n0.125",
+  "page": "book/ch07.md | Workshop 54 | PDF page 219"
+ },
+ {
+  "day": 268,
+  "lesson": "Memory across positions",
+  "task": "Change",
+  "instructions": "Keep the whole previous state at every step.",
+  "path": "examples/54_example.py",
+  "key": "solutions/54_changed.py",
+  "result": "1.0\n1.0\n1.0\n1.0",
+  "page": "book/ch07.md | Workshop 54 | PDF page 220"
+ },
+ {
+  "day": 269,
+  "lesson": "Memory across positions",
+  "task": "Build",
+  "instructions": "Build a PyTorch GRU with two features per step and four hidden features. Feed one sequence of length three. Print the shapes of the outputs and the final state.",
+  "path": "examples/54_example.py",
+  "key": "solutions/54_answer.py",
+  "result": "(1, 3, 4) (1, 1, 4)",
+  "page": "book/ch07.md | Workshop 54 | PDF page 220"
+ },
+ {
+  "day": 270,
+  "lesson": "Memory across positions",
+  "task": "Repair",
+  "instructions": "Independent documents must start with a fresh state.",
+  "path": "debug/54_broken.py",
+  "key": "solutions/54_fixed.py",
+  "result": "3\n4",
+  "page": "book/ch07.md | Workshop 54 | PDF page 220"
+ },
+ {
+  "day": 271,
+  "lesson": "Positions change a token",
+  "task": "Predict",
+  "instructions": "A Transformer reads a whole window at once during training. A token lookup alone would give repeated letters the same representation. Add an embedding indexed by position. The model can adjust both tables as it learns. A position here measures distance from the start of the current window.",
+  "path": "examples/55_example.py",
+  "key": "examples/55_example.py",
+  "result": "[[1.0, 3.0], [3.0, 2.0]]",
+  "page": "book/ch08.md | Workshop 55 | PDF page 227"
+ },
+ {
+  "day": 272,
+  "lesson": "Positions change a token",
+  "task": "Explain",
+  "instructions": "The first vector becomes one and three. The second becomes three and two. Adding vectors preserves width. Concatenating would double it. A learned position table has a fixed row count. The bundled decoder crops old context before it reaches the end of that table.",
+  "path": "examples/55_example.py",
+  "key": "examples/55_example.py",
+  "result": "[[1.0, 3.0], [3.0, 2.0]]",
+  "page": "book/ch08.md | Workshop 55 | PDF page 227"
+ },
+ {
+  "day": 273,
+  "lesson": "Positions change a token",
+  "task": "Change",
+  "instructions": "Give both places the same vector. Can this addition distinguish the copies now?",
+  "path": "examples/55_example.py",
+  "key": "solutions/55_changed.py",
+  "result": "[[1.0, 3.0], [1.0, 3.0]]",
+  "page": "book/ch08.md | Workshop 55 | PDF page 228"
+ },
+ {
+  "day": 274,
+  "lesson": "Positions change a token",
+  "task": "Build",
+  "instructions": "Add positions of shape (3, 2) to a zero batch of shape (2, 3, 2). Verify that both examples receive identical position features.",
+  "path": "examples/55_example.py",
+  "key": "solutions/55_answer.py",
+  "result": "(2, 3, 2) True",
+  "page": "book/ch08.md | Workshop 55 | PDF page 228"
+ },
+ {
+  "day": 275,
+  "lesson": "Positions change a token",
+  "task": "Repair",
+  "instructions": "Use consecutive positions for all tokens in a single row.",
+  "path": "debug/55_broken.py",
+  "key": "solutions/55_fixed.py",
+  "result": "[0, 1, 2]",
+  "page": "book/ch08.md | Workshop 55 | PDF page 228"
+ },
+ {
+  "day": 276,
+  "lesson": "Queries, keys and values",
+  "task": "Predict",
+  "instructions": "Attention lets a position read information from other positions. A query describes what it seeks. A key describes a match. A value carries the material to combine. A dot product gives each key a score. Scale by the square root of head width before applying softmax.",
+  "path": "examples/56_example.py",
+  "key": "examples/56_example.py",
+  "result": "0.67\n3.981",
+  "page": "book/ch08.md | Workshop 56 | PDF page 236"
+ },
+ {
+  "day": 277,
+  "lesson": "Queries, keys and values",
+  "task": "Explain",
+  "instructions": "The transpose makes keys into columns for the dot products. Only the first key matches the query. Its share is about 0.67. The answer is a weighted average of two and eight. A stronger match pulls the output toward two without discarding the other value completely.",
+  "path": "examples/56_example.py",
+  "key": "examples/56_example.py",
+  "result": "0.67\n3.981",
+  "page": "book/ch08.md | Workshop 56 | PDF page 236"
+ },
+ {
+  "day": 278,
+  "lesson": "Queries, keys and values",
+  "task": "Change",
+  "instructions": "Reverse the two query features and predict which value gets more weight.",
+  "path": "examples/56_example.py",
+  "key": "solutions/56_changed.py",
+  "result": "0.33\n6.019",
+  "page": "book/ch08.md | Workshop 56 | PDF page 237"
+ },
+ {
+  "day": 279,
+  "lesson": "Queries, keys and values",
+  "task": "Build",
+  "instructions": "Give three keys equal scores and values one, two and nine. Compute their attention output and verify that the shares sum to one.",
+  "path": "examples/56_example.py",
+  "key": "solutions/56_answer.py",
+  "result": "1.0\n4.0",
+  "page": "book/ch08.md | Workshop 56 | PDF page 237"
+ },
+ {
+  "day": 280,
+  "lesson": "Queries, keys and values",
+  "task": "Repair",
+  "instructions": "Attention shares must add to one in every query row.",
+  "path": "debug/56_broken.py",
+  "key": "solutions/56_fixed.py",
+  "result": "[1.0, 1.0]",
+  "page": "book/ch08.md | Workshop 56 | PDF page 237"
+ },
+ {
+  "day": 281,
+  "lesson": "Hiding future answers",
+  "task": "Predict",
+  "instructions": "During training we know the entire sequence. At prediction time the next answer is unavailable. A causal mask prevents a position from reading later positions. In a square score table, a row is the current query and a column is a possible source. Hide cells above the diagonal.",
+  "path": "examples/57_example.py",
+  "key": "examples/57_example.py",
+  "result": "[1.0, 0.0, 0.0]\n[0.5, 0.5, 0.0]\n[0.333, 0.333, 0.333]",
+  "page": "book/ch08.md | Workshop 57 | PDF page 239"
+ },
+ {
+  "day": 282,
+  "lesson": "Hiding future answers",
+  "task": "Explain",
+  "instructions": "Negative infinity contributes zero after exponentiation. Position zero can read itself. Position one can read two places, so equal scores give each half. The third can read all three. This lets the model see the current input while predicting the next token.",
+  "path": "examples/57_example.py",
+  "key": "examples/57_example.py",
+  "result": "[1.0, 0.0, 0.0]\n[0.5, 0.5, 0.0]\n[0.333, 0.333, 0.333]",
+  "page": "book/ch08.md | Workshop 57 | PDF page 239"
+ },
+ {
+  "day": 283,
+  "lesson": "Hiding future answers",
+  "task": "Change",
+  "instructions": "Hide the diagonal too by using triu(0). Observe what happens to the first row.",
+  "path": "examples/57_example.py",
+  "key": "solutions/57_changed.py",
+  "result": "[nan, nan, nan]\n[1.0, 0.0, 0.0]\n[0.5, 0.5, 0.0]",
+  "page": "book/ch08.md | Workshop 57 | PDF page 240"
+ },
+ {
+  "day": 284,
+  "lesson": "Hiding future answers",
+  "task": "Build",
+  "instructions": "Prove that changing a future value cannot affect a masked weighted sum. Use values 4, 8 and 12. Hide the final one and change it to 900.",
+  "path": "examples/57_example.py",
+  "key": "solutions/57_answer.py",
+  "result": "6.0\n6.0",
+  "page": "book/ch08.md | Workshop 57 | PDF page 240"
+ },
+ {
+  "day": 285,
+  "lesson": "Hiding future answers",
+  "task": "Repair",
+  "instructions": "The current token should be visible to itself.",
+  "path": "debug/57_broken.py",
+  "key": "solutions/57_fixed.py",
+  "result": "[0, 1, 1]",
+  "page": "book/ch08.md | Workshop 57 | PDF page 240"
+ },
+ {
+  "day": 286,
+  "lesson": "Splitting attention into heads",
+  "task": "Predict",
+  "instructions": "A head is one attention calculation over part of the feature width. Multiple heads learn separate projections. The batch and head axes remain independent during each matrix product. The number of features per head must be a whole number.",
+  "path": "examples/58_example.py",
+  "key": "examples/58_example.py",
+  "result": "(2, 2, 3, 4) True",
+  "page": "book/ch08.md | Workshop 58 | PDF page 242"
+ },
+ {
+  "day": 287,
+  "lesson": "Splitting attention into heads",
+  "task": "Explain",
+  "instructions": "The first reshape splits eight into two groups of four. Transpose brings heads before time. Each head now sees three time positions. Swap the axes back before joining the features. A wrong reshape can preserve the number of elements and still mix different positions.",
+  "path": "examples/58_example.py",
+  "key": "examples/58_example.py",
+  "result": "(2, 2, 3, 4) True",
+  "page": "book/ch08.md | Workshop 58 | PDF page 242"
+ },
+ {
+  "day": 288,
+  "lesson": "Splitting attention into heads",
+  "task": "Change",
+  "instructions": "Use four heads and check the new width of each one.",
+  "path": "examples/58_example.py",
+  "key": "solutions/58_changed.py",
+  "result": "(2, 4, 3, 2) True",
+  "page": "book/ch08.md | Workshop 58 | PDF page 243"
+ },
+ {
+  "day": 289,
+  "lesson": "Splitting attention into heads",
+  "task": "Build",
+  "instructions": "Create a joint projection from width eight to 24. Split the result into three equal pieces along the final axis. Print the three shapes for a batch of two and length three.",
+  "path": "examples/58_example.py",
+  "key": "solutions/58_answer.py",
+  "result": "[(2, 3, 8), (2, 3, 8), (2, 3, 8)]",
+  "page": "book/ch08.md | Workshop 58 | PDF page 243"
+ },
+ {
+  "day": 290,
+  "lesson": "Splitting attention into heads",
+  "task": "Repair",
+  "instructions": "Head zero should receive features zero and one at both positions.",
+  "path": "debug/58_broken.py",
+  "key": "solutions/58_fixed.py",
+  "result": "[[0, 1], [4, 5]]",
+  "page": "book/ch08.md | Workshop 58 | PDF page 243"
+ },
+ {
+  "day": 291,
+  "lesson": "Residual paths and normalization",
+  "task": "Predict",
+  "instructions": "A residual connection adds a learned change to an existing representation. This gives later layers a direct path to earlier features. Layer normalization centers and scales the features at one position at a time. Our decoder normalizes before attention and again before the small network inside each block.",
+  "path": "examples/59_example.py",
+  "key": "examples/59_example.py",
+  "result": "[[-1.0, 1.0], [-1.0, 1.0]]\n[[2.0, 4.0], [10.0, 12.0]]",
+  "page": "book/ch08.md | Workshop 59 | PDF page 247"
+ },
+ {
+  "day": 292,
+  "lesson": "Residual paths and normalization",
+  "task": "Explain",
+  "instructions": "Each row differs by a constant shift, so both normalized patterns are alike. The learned scale starts at one and the offset starts at zero. A small number in the denominator protects against zero variance. The second print shows an unchanged path when the learned change is zero.",
+  "path": "examples/59_example.py",
+  "key": "examples/59_example.py",
+  "result": "[[-1.0, 1.0], [-1.0, 1.0]]\n[[2.0, 4.0], [10.0, 12.0]]",
+  "page": "book/ch08.md | Workshop 59 | PDF page 247"
+ },
+ {
+  "day": 293,
+  "lesson": "Residual paths and normalization",
+  "task": "Change",
+  "instructions": "Add one copy of the normalized change and inspect the original scale.",
+  "path": "examples/59_example.py",
+  "key": "solutions/59_changed.py",
+  "result": "[[-1.0, 1.0], [-1.0, 1.0]]\n[[1.0, 5.0], [9.0, 13.0]]",
+  "page": "book/ch08.md | Workshop 59 | PDF page 248"
+ },
+ {
+  "day": 294,
+  "lesson": "Residual paths and normalization",
+  "task": "Build",
+  "instructions": "Build a feed-forward layer that expands four features to sixteen and returns to four with GELU between the two linear maps. Add the input back. Check the result shape.",
+  "path": "examples/59_example.py",
+  "key": "solutions/59_answer.py",
+  "result": "(2, 3, 4)",
+  "page": "book/ch08.md | Workshop 59 | PDF page 248"
+ },
+ {
+  "day": 295,
+  "lesson": "Residual paths and normalization",
+  "task": "Repair",
+  "instructions": "A zero residual branch must preserve its input.",
+  "path": "debug/59_broken.py",
+  "key": "solutions/59_fixed.py",
+  "result": "[2.0, 5.0]",
+  "page": "book/ch08.md | Workshop 59 | PDF page 248"
+ },
+ {
+  "day": 296,
+  "lesson": "From a window to one loss",
+  "task": "Predict",
+  "instructions": "For a batch of B sequences, T positions and V possible tokens, the decoder returns B by T by V raw scores. Each position has its own next-token answer. Merge the first two axes so each row of scores faces exactly one integer target. Keep the vocabulary axis last.",
+  "path": "examples/60_example.py",
+  "key": "examples/60_example.py",
+  "result": "(6, 4) 1.3863",
+  "page": "book/ch08.md | Workshop 60 | PDF page 250"
+ },
+ {
+  "day": 297,
+  "lesson": "From a window to one loss",
+  "task": "Explain",
+  "instructions": "Six predictions share the same four choices. Equal scores give each token probability one quarter. The average loss equals the natural logarithm of four. This calculation is a quick test for the shape and reduction of a new loss function.",
+  "path": "examples/60_example.py",
+  "key": "examples/60_example.py",
+  "result": "(6, 4) 1.3863",
+  "page": "book/ch08.md | Workshop 60 | PDF page 250"
+ },
+ {
+  "day": 298,
+  "lesson": "From a window to one loss",
+  "task": "Change",
+  "instructions": "Double the vocabulary while keeping every score at zero.",
+  "path": "examples/60_example.py",
+  "key": "solutions/60_changed.py",
+  "result": "(6, 8) 2.0794",
+  "page": "book/ch08.md | Workshop 60 | PDF page 251"
+ },
+ {
+  "day": 299,
+  "lesson": "From a window to one loss",
+  "task": "Build",
+  "instructions": "Use two rows of logits. Make the first target valid and set the second target to minus one. Ignore that index in cross entropy. Compare the result with using only the first row.",
+  "path": "examples/60_example.py",
+  "key": "solutions/60_answer.py",
+  "result": "True",
+  "page": "book/ch08.md | Workshop 60 | PDF page 251"
+ },
+ {
+  "day": 300,
+  "lesson": "From a window to one loss",
+  "task": "Repair",
+  "instructions": "Flatten targets in the same batch order used by the logits.",
+  "path": "debug/60_broken.py",
+  "key": "solutions/60_fixed.py",
+  "result": "[1, 2, 3, 4]",
+  "page": "book/ch08.md | Workshop 60 | PDF page 251"
+ },
+ {
+  "day": 301,
+  "lesson": "Choosing the next token",
+  "task": "Predict",
+  "instructions": "Generation is a loop. Feed the visible prefix to the decoder, take the last position's scores, choose a token and append it. Greedy selection always takes the largest score. Sampling draws from probabilities. Temperature changes how concentrated those probabilities are before the draw.",
+  "path": "examples/61_example.py",
+  "key": "examples/61_example.py",
+  "result": "0.5 0.867\n1.0 0.665\n2.0 0.506",
+  "page": "book/ch08.md | Workshop 61 | PDF page 253"
+ },
+ {
+  "day": 302,
+  "lesson": "Choosing the next token",
+  "task": "Explain",
+  "instructions": "A low positive temperature makes the largest score more dominant. A high one spreads the mass. The largest index stays the same at every positive temperature, so changing temperature alone will not change a greedy choice. Generation needs an end condition even if no end symbol arrives.",
+  "path": "examples/61_example.py",
+  "key": "examples/61_example.py",
+  "result": "0.5 0.867\n1.0 0.665\n2.0 0.506",
+  "page": "book/ch08.md | Workshop 61 | PDF page 253"
+ },
+ {
+  "day": 303,
+  "lesson": "Choosing the next token",
+  "task": "Change",
+  "instructions": "Give the two largest values a tie. Can either receive more than half the probability?",
+  "path": "examples/61_example.py",
+  "key": "solutions/61_changed.py",
+  "result": "0.5 0.495\n1.0 0.468\n2.0 0.422",
+  "page": "book/ch08.md | Workshop 61 | PDF page 254"
+ },
+ {
+  "day": 304,
+  "lesson": "Choosing the next token",
+  "task": "Build",
+  "instructions": "Simulate greedy decoding with a table that moves token 0 to 1 and 1 to 2. Stop at token 2 or after five choices. Keep the initial token in the result.",
+  "path": "examples/61_example.py",
+  "key": "solutions/61_answer.py",
+  "result": "[0, 1, 2]",
+  "page": "book/ch08.md | Workshop 61 | PDF page 254"
+ },
+ {
+  "day": 305,
+  "lesson": "Choosing the next token",
+  "task": "Repair",
+  "instructions": "Use the most recent score row to continue the prefix.",
+  "path": "debug/61_broken.py",
+  "key": "solutions/61_fixed.py",
+  "result": "1",
+  "page": "book/ch08.md | Workshop 61 | PDF page 254"
+ },
+ {
+  "day": 306,
+  "lesson": "A clean corpus before a large run",
+  "task": "Predict",
+  "instructions": "A corpus is the collection of documents used by a language model. Keep a record of source, permission, language, date and purpose for every group. Remove secrets and personal information before work begins. Split by source or author before you pack documents into windows. Check for repeat text across the split.",
+  "path": "examples/62_example.py",
+  "key": "examples/62_example.py",
+  "result": "['fix  the CHART']",
+  "page": "book/ch09.md | Workshop 62 | PDF page 262"
+ },
+ {
+  "day": 307,
+  "lesson": "A clean corpus before a large run",
+  "task": "Explain",
+  "instructions": "casefold is a form of case normalization. Splitting and joining collapses whitespace for comparison. The normalized copy is a search key. The original may still be important. In source code, changing indentation can change what the program does.",
+  "path": "examples/62_example.py",
+  "key": "examples/62_example.py",
+  "result": "['fix  the CHART']",
+  "page": "book/ch09.md | Workshop 62 | PDF page 262"
+ },
+ {
+  "day": 308,
+  "lesson": "A clean corpus before a large run",
+  "task": "Change",
+  "instructions": "Change the development request to Repair the chart. Explain the missed match.",
+  "path": "examples/62_example.py",
+  "key": "solutions/62_changed.py",
+  "result": "[]",
+  "page": "book/ch09.md | Workshop 62 | PDF page 263"
+ },
+ {
+  "day": 309,
+  "lesson": "A clean corpus before a large run",
+  "task": "Build",
+  "instructions": "Make a summary for three documents. Count UTF-8 bytes after trimming each document and adding a newline. Report how much space is needed for the longest one.",
+  "path": "examples/62_example.py",
+  "key": "solutions/62_answer.py",
+  "result": "[4, 5, 6] 15 6",
+  "page": "book/ch09.md | Workshop 62 | PDF page 263"
+ },
+ {
+  "day": 310,
+  "lesson": "A clean corpus before a large run",
+  "task": "Repair",
+  "instructions": "Find the duplicate despite its extra spaces.",
+  "path": "debug/62_broken.py",
+  "key": "solutions/62_fixed.py",
+  "result": "True",
+  "page": "book/ch09.md | Workshop 62 | PDF page 263"
+ },
+ {
+  "day": 311,
+  "lesson": "Counting a model before allocation",
+  "task": "Predict",
+  "instructions": "A parameter is an adjustable number. For width d, a square dense layer has d times d weights and d biases. A decoder block combines four attention maps, two wider layers and two normalizers. Count every part before choosing an experiment. The output table in our decoder is separate from the input table.",
+  "path": "examples/63_example.py",
+  "key": "examples/63_example.py",
+  "result": "198272 867072\n13.23",
+  "page": "book/ch09.md | Workshop 63 | PDF page 265"
+ },
+ {
+  "day": 312,
+  "lesson": "Counting a model before allocation",
+  "task": "Explain",
+  "instructions": "Attention needs four square weight matrices and four bias vectors. The wide layers use eight square matrices worth of weights and five widths of bias. Two normalizers add four widths. A simple budget for FP32 weights, gradients and two Adam moments is sixteen bytes per parameter.",
+  "path": "examples/63_example.py",
+  "key": "examples/63_example.py",
+  "result": "198272 867072\n13.23",
+  "page": "book/ch09.md | Workshop 63 | PDF page 265"
+ },
+ {
+  "day": 313,
+  "lesson": "Counting a model before allocation",
+  "task": "Change",
+  "instructions": "Use the medium configuration with width 512, eight blocks and context 256.",
+  "path": "examples/63_example.py",
+  "key": "solutions/63_changed.py",
+  "result": "3152384 25613312\n390.83",
+  "page": "book/ch09.md | Workshop 63 | PDF page 266"
+ },
+ {
+  "day": 314,
+  "lesson": "Counting a model before allocation",
+  "task": "Build",
+  "instructions": "Estimate the memory of weights alone and then the sixteen-byte budget for 128,762,880 parameters. Divide by 2 to the power 30 for GiB.",
+  "path": "examples/63_example.py",
+  "key": "solutions/63_answer.py",
+  "result": "0.48 GiB\n1.919 GiB",
+  "page": "book/ch09.md | Workshop 63 | PDF page 266"
+ },
+ {
+  "day": 315,
+  "lesson": "Counting a model before allocation",
+  "task": "Repair",
+  "instructions": "Count all weights and biases in a dense map from three inputs to two outputs.",
+  "path": "debug/63_broken.py",
+  "key": "solutions/63_fixed.py",
+  "result": "8",
+  "page": "book/ch09.md | Workshop 63 | PDF page 266"
+ },
+ {
+  "day": 316,
+  "lesson": "One optimizer update",
+  "task": "Predict",
+  "instructions": "A micro-batch is the small group that fits in memory at one time. Gradient accumulation runs backward several times before one optimizer step. With equal groups, divide each mean loss by the number of groups. Across devices, distributed data parallel training normally averages the gradients from each replica.",
+  "path": "examples/64_example.py",
+  "key": "examples/64_example.py",
+  "result": "3072 3072000",
+  "page": "book/ch09.md | Workshop 64 | PDF page 268"
+ },
+ {
+  "day": 317,
+  "lesson": "One optimizer update",
+  "task": "Explain",
+  "instructions": "Eight windows of length 64 contain 512 target bytes on each worker. Two backward passes on each of three workers give 3072 targets per global update. The count includes repeated or overlapping bytes. It measures processed targets, not the amount of original writing.",
+  "path": "examples/64_example.py",
+  "key": "examples/64_example.py",
+  "result": "3072 3072000",
+  "page": "book/ch09.md | Workshop 64 | PDF page 268"
+ },
+ {
+  "day": 318,
+  "lesson": "One optimizer update",
+  "task": "Change",
+  "instructions": "Keep the number of targets fixed with batch four and accumulation four.",
+  "path": "examples/64_example.py",
+  "key": "solutions/64_changed.py",
+  "result": "3072 3072000",
+  "page": "book/ch09.md | Workshop 64 | PDF page 269"
+ },
+ {
+  "day": 319,
+  "lesson": "One optimizer update",
+  "task": "Build",
+  "instructions": "Two small batches have mean gradients 2 and 8. The first has three examples and the second has one. Compare equal weighting with the correct example-weighted mean.",
+  "path": "examples/64_example.py",
+  "key": "solutions/64_answer.py",
+  "result": "5.0 3.5",
+  "page": "book/ch09.md | Workshop 64 | PDF page 269"
+ },
+ {
+  "day": 320,
+  "lesson": "One optimizer update",
+  "task": "Repair",
+  "instructions": "Report global targets per optimizer update with two workers.",
+  "path": "debug/64_broken.py",
+  "key": "solutions/64_fixed.py",
+  "result": "768",
+  "page": "book/ch09.md | Workshop 64 | PDF page 269"
+ },
+ {
+  "day": 321,
+  "lesson": "Step size, warmup and clipping",
+  "task": "Predict",
+  "instructions": "A learning rate controls update size. A schedule changes it over time. Warmup starts small, and decay reduces later changes. Gradient clipping limits the length of the gradient vector. These tools address different problems. Inspect your loss and data first when a run becomes unstable.",
+  "path": "examples/65_example.py",
+  "key": "examples/65_example.py",
+  "result": "1 0.0002999\n10 0.0029339\n50 0.00165\n100 0.0003",
+  "page": "book/ch09.md | Workshop 65 | PDF page 271"
+ },
+ {
+  "day": 322,
+  "lesson": "Step size, warmup and clipping",
+  "task": "Explain",
+  "instructions": "The cosine begins close to one and reaches minus one inside the final expression. Its scaled factor ends at 0.10. The warmup multiplier reaches one at step ten. The schedule follows optimizer steps. Restarting at step one would repeat the warmup.",
+  "path": "examples/65_example.py",
+  "key": "examples/65_example.py",
+  "result": "1 0.0002999\n10 0.0029339\n50 0.00165\n100 0.0003",
+  "page": "book/ch09.md | Workshop 65 | PDF page 271"
+ },
+ {
+  "day": 323,
+  "lesson": "Step size, warmup and clipping",
+  "task": "Change",
+  "instructions": "Compare the same schedule with a peak scale of 0.001.",
+  "path": "examples/65_example.py",
+  "key": "solutions/65_changed.py",
+  "result": "1 0.0001\n10 0.000978\n50 0.00055\n100 0.0001",
+  "page": "book/ch09.md | Workshop 65 | PDF page 272"
+ },
+ {
+  "day": 324,
+  "lesson": "Step size, warmup and clipping",
+  "task": "Build",
+  "instructions": "Clip a two-component gradient [3, 4] to length two without changing direction. Use the smaller of one and the desired length divided by the original length. Handle zero.",
+  "path": "examples/65_example.py",
+  "key": "solutions/65_answer.py",
+  "result": "[1.2, 1.6]",
+  "page": "book/ch09.md | Workshop 65 | PDF page 272"
+ },
+ {
+  "day": 325,
+  "lesson": "Step size, warmup and clipping",
+  "task": "Repair",
+  "instructions": "The last update must still use ten percent of the peak rate.",
+  "path": "debug/65_broken.py",
+  "key": "solutions/65_fixed.py",
+  "result": "0.1",
+  "page": "book/ch09.md | Workshop 65 | PDF page 272"
+ },
+ {
+  "day": 326,
+  "lesson": "Saving progress without losing the best",
+  "task": "Predict",
+  "instructions": "A checkpoint records enough information to reopen a run. A model for prediction needs its settings and weights. Continuing training also needs optimizer state and a consistent position in the schedule. Save separate files for the best measured result and the most recent update.",
+  "path": "examples/66_example.py",
+  "key": "examples/66_example.py",
+  "result": "best 2 last 4",
+  "page": "book/ch09.md | Workshop 66 | PDF page 276"
+ },
+ {
+  "day": 327,
+  "lesson": "Saving progress without losing the best",
+  "task": "Explain",
+  "instructions": "Positive infinity lets the first finite score win. The strict comparison preserves the earliest best when two values tie. The last step can be useful for continuing an interrupted run while an earlier version is better for a demonstration.",
+  "path": "examples/66_example.py",
+  "key": "examples/66_example.py",
+  "result": "best 2 last 4",
+  "page": "book/ch09.md | Workshop 66 | PDF page 276"
+ },
+ {
+  "day": 328,
+  "lesson": "Saving progress without losing the best",
+  "task": "Change",
+  "instructions": "Make the last score tie the best. Which version wins?",
+  "path": "examples/66_example.py",
+  "key": "solutions/66_changed.py",
+  "result": "best 2 last 4",
+  "page": "book/ch09.md | Workshop 66 | PDF page 277"
+ },
+ {
+  "day": 329,
+  "lesson": "Saving progress without losing the best",
+  "task": "Build",
+  "instructions": "Record a small progress dictionary as JSON. Write to a neighboring temporary file first. Replace the destination after the write succeeds and read the stored step.",
+  "path": "examples/66_example.py",
+  "key": "solutions/66_answer.py",
+  "result": "75",
+  "page": "book/ch09.md | Workshop 66 | PDF page 277"
+ },
+ {
+  "day": 330,
+  "lesson": "Saving progress without losing the best",
+  "task": "Repair",
+  "instructions": "Save a snapshot that does not change when the live weights move.",
+  "path": "debug/66_broken.py",
+  "key": "solutions/66_fixed.py",
+  "result": "1.0",
+  "page": "book/ch09.md | Workshop 66 | PDF page 277"
+ },
+ {
+  "day": 331,
+  "lesson": "Comparing language models",
+  "task": "Predict",
+  "instructions": "Loss in natural logarithm units is often called nats. Divide mean loss by the natural logarithm of two for bits per target. For the byte model each target is a byte. Exponentiating mean loss gives perplexity. Compare like with like using the same data and context policy.",
+  "path": "examples/67_example.py",
+  "key": "examples/67_example.py",
+  "result": "2.0466\n4.1312",
+  "page": "book/ch09.md | Workshop 67 | PDF page 279"
+ },
+ {
+  "day": 332,
+  "lesson": "Comparing language models",
+  "task": "Explain",
+  "instructions": "A uniform guess among 256 bytes costs eight bits per byte. Learning predictable spaces and common templates lowers that number. A low byte loss alone cannot show that a model follows instructions. Count full correct answers separately for a routing task.",
+  "path": "examples/67_example.py",
+  "key": "examples/67_example.py",
+  "result": "2.0466\n4.1312",
+  "page": "book/ch09.md | Workshop 67 | PDF page 279"
+ },
+ {
+  "day": 333,
+  "lesson": "Comparing language models",
+  "task": "Change",
+  "instructions": "Measure the uniform baseline by setting nats to the logarithm of 256.",
+  "path": "examples/67_example.py",
+  "key": "solutions/67_changed.py",
+  "result": "8.0\n256.0",
+  "page": "book/ch09.md | Workshop 67 | PDF page 280"
+ },
+ {
+  "day": 334,
+  "lesson": "Comparing language models",
+  "task": "Build",
+  "instructions": "The first window has 64 predictions with mean loss 1.2. The last has 6 with mean 2.5. Compute the loss weighted by target count and convert to bits per byte.",
+  "path": "examples/67_example.py",
+  "key": "solutions/67_answer.py",
+  "result": "1.3114 1.892",
+  "page": "book/ch09.md | Workshop 67 | PDF page 280"
+ },
+ {
+  "day": 335,
+  "lesson": "Comparing language models",
+  "task": "Repair",
+  "instructions": "A uniform distribution over four choices should cost two bits per choice.",
+  "path": "debug/67_broken.py",
+  "key": "solutions/67_fixed.py",
+  "result": "2.0",
+  "page": "book/ch09.md | Workshop 67 | PDF page 280"
+ },
+ {
+  "day": 336,
+  "lesson": "A budget before a long run",
+  "task": "Predict",
+  "instructions": "Throughput means useful work per second. Measure actual targets per second using a short pilot on the intended hardware. Include validation and checkpoint time in an end-to-end estimate. Multiply the cost of one update by the number of updates. Set a stop budget before trying a larger model.",
+  "path": "examples/68_example.py",
+  "key": "examples/68_example.py",
+  "result": "10240000 1.78",
+  "page": "book/ch09.md | Workshop 68 | PDF page 282"
+ },
+ {
+  "day": 337,
+  "lesson": "A budget before a long run",
+  "task": "Explain",
+  "instructions": "These are planning numbers. The calculation predicts wall hours only if speed stays steady. A longer context often reduces speed because every query can interact with many keys. Doubling the number of positions can quadruple the number of score pairs in full attention.",
+  "path": "examples/68_example.py",
+  "key": "examples/68_example.py",
+  "result": "10240000 1.78",
+  "page": "book/ch09.md | Workshop 68 | PDF page 282"
+ },
+ {
+  "day": 338,
+  "lesson": "A budget before a long run",
+  "task": "Change",
+  "instructions": "Cut speed in half and compare the wall time.",
+  "path": "examples/68_example.py",
+  "key": "solutions/68_changed.py",
+  "result": "10240000 3.56",
+  "page": "book/ch09.md | Workshop 68 | PDF page 283"
+ },
+ {
+  "day": 339,
+  "lesson": "A budget before a long run",
+  "task": "Build",
+  "instructions": "An imaginary machine costs two credits per hour. You have nine credits. At 600 targets per second and 4096 targets per update, how many whole updates fit if a half hour is reserved for setup?",
+  "path": "examples/68_example.py",
+  "key": "solutions/68_answer.py",
+  "result": "2109",
+  "page": "book/ch09.md | Workshop 68 | PDF page 283"
+ },
+ {
+  "day": 340,
+  "lesson": "A budget before a long run",
+  "task": "Repair",
+  "instructions": "Convert 7200 seconds to hours.",
+  "path": "debug/68_broken.py",
+  "key": "solutions/68_fixed.py",
+  "result": "2.0",
+  "page": "book/ch09.md | Workshop 68 | PDF page 283"
+ },
+ {
+  "day": 341,
+  "lesson": "From a prediction to a proposal",
+  "task": "Predict",
+  "instructions": "A classifier chooses a label. An agent also observes a situation, chooses a permitted action and checks what happened. Keep the prediction separate from permission. A manager may propose a route. An owner can insist on review before any action changes a project.",
+  "path": "examples/69_example.py",
+  "key": "examples/69_example.py",
+  "result": "test\nask",
+  "page": "book/ch10.md | Workshop 69 | PDF page 296"
+ },
+ {
+  "day": 342,
+  "lesson": "From a prediction to a proposal",
+  "task": "Explain",
+  "instructions": "The first proposal has a recognized label and meets the chosen threshold. The second label is outside the approved set. Even a high score cannot add permission. A threshold is an operating choice that must be checked against real mistakes on held-out examples.",
+  "path": "examples/69_example.py",
+  "key": "examples/69_example.py",
+  "result": "test\nask",
+  "page": "book/ch10.md | Workshop 69 | PDF page 296"
+ },
+ {
+  "day": 343,
+  "lesson": "From a prediction to a proposal",
+  "task": "Change",
+  "instructions": "Raise the threshold to 0.9. Which request still passes?",
+  "path": "examples/69_example.py",
+  "key": "solutions/69_changed.py",
+  "result": "ask\nask",
+  "page": "book/ch10.md | Workshop 69 | PDF page 297"
+ },
+ {
+  "day": 344,
+  "lesson": "From a prediction to a proposal",
+  "task": "Build",
+  "instructions": "Reject a score outside zero to one, an unknown label or a score below 0.7. Test a negative value, a value above one and the lower boundary.",
+  "path": "examples/69_example.py",
+  "key": "solutions/69_answer.py",
+  "result": "ask\nask\nfix",
+  "page": "book/ch10.md | Workshop 69 | PDF page 297"
+ },
+ {
+  "day": 345,
+  "lesson": "From a prediction to a proposal",
+  "task": "Repair",
+  "instructions": "A confident unsupported proposal must still be held.",
+  "path": "debug/69_broken.py",
+  "key": "solutions/69_fixed.py",
+  "result": "False",
+  "page": "book/ch10.md | Workshop 69 | PDF page 297"
+ },
+ {
+  "day": 346,
+  "lesson": "Looking up a local policy",
+  "task": "Predict",
+  "instructions": "Retrieval supplies a relevant passage when a request arrives. It lets a team update its rules without changing model weights. Start with sets of words. The Jaccard score is the number of shared terms divided by the number of distinct terms across both sets.",
+  "path": "examples/70_example.py",
+  "key": "examples/70_example.py",
+  "result": "0.67\n0.33",
+  "page": "book/ch10.md | Workshop 70 | PDF page 299"
+ },
+ {
+  "day": 347,
+  "lesson": "Looking up a local policy",
+  "task": "Explain",
+  "instructions": "The first rule shares two terms from a union of three. The second shares one from three. A lexical score cannot understand all meanings. In particular, a short word like no can reverse a policy without changing the overlap very much.",
+  "path": "examples/70_example.py",
+  "key": "examples/70_example.py",
+  "result": "0.67\n0.33",
+  "page": "book/ch10.md | Workshop 70 | PDF page 299"
+ },
+ {
+  "day": 348,
+  "lesson": "Looking up a local policy",
+  "task": "Change",
+  "instructions": "Use an empty query. Do any rules deserve a match?",
+  "path": "examples/70_example.py",
+  "key": "solutions/70_changed.py",
+  "result": "0.0\n0.0",
+  "page": "book/ch10.md | Workshop 70 | PDF page 300"
+ },
+ {
+  "day": 349,
+  "lesson": "Looking up a local policy",
+  "task": "Build",
+  "instructions": "Store two policies under IDs. Given the query backup, return matching IDs. If there are no matches return an empty list. Try a missing word too.",
+  "path": "examples/70_example.py",
+  "key": "solutions/70_answer.py",
+  "result": "['P1']\n[]",
+  "page": "book/ch10.md | Workshop 70 | PDF page 300"
+ },
+ {
+  "day": 350,
+  "lesson": "Looking up a local policy",
+  "task": "Repair",
+  "instructions": "Use the size of the union to score overlap.",
+  "path": "debug/70_broken.py",
+  "key": "solutions/70_fixed.py",
+  "result": "0.3333333333333333",
+  "page": "book/ch10.md | Workshop 70 | PDF page 300"
+ },
+ {
+  "day": 351,
+  "lesson": "Selecting a reviewed tool",
+  "task": "Predict",
+  "instructions": "A developer prototype can choose between a few tested operations. A dictionary maps an operation name to a function. Reading a name from text never needs to execute that text as code. Check the argument types and the allowed range before acting on a real system.",
+  "path": "examples/71_example.py",
+  "key": "examples/71_example.py",
+  "result": "10",
+  "page": "book/ch10.md | Workshop 71 | PDF page 302"
+ },
+ {
+  "day": 352,
+  "lesson": "Selecting a reviewed tool",
+  "task": "Explain",
+  "instructions": "The dictionary holds the function itself. Parentheses after lookup call it. If a name is missing, the fallback avoids a lookup error. The caller gives the two numbers. In this example there is no file access, shell or network tool.",
+  "path": "examples/71_example.py",
+  "key": "examples/71_example.py",
+  "result": "10",
+  "page": "book/ch10.md | Workshop 71 | PDF page 302"
+ },
+ {
+  "day": 353,
+  "lesson": "Selecting a reviewed tool",
+  "task": "Change",
+  "instructions": "Request an unregistered delete operation and check the fallback.",
+  "path": "examples/71_example.py",
+  "key": "solutions/71_changed.py",
+  "result": "review",
+  "page": "book/ch10.md | Workshop 71 | PDF page 303"
+ },
+ {
+  "day": 354,
+  "lesson": "Selecting a reviewed tool",
+  "task": "Build",
+  "instructions": "Add a divide function that returns None for a zero divisor. Write three tests covering an ordinary pair, a negative number and zero. Do not change the inputs to hide a failure.",
+  "path": "examples/71_example.py",
+  "key": "solutions/71_answer.py",
+  "result": "Three checks passed",
+  "page": "book/ch10.md | Workshop 71 | PDF page 303"
+ },
+ {
+  "day": 355,
+  "lesson": "Selecting a reviewed tool",
+  "task": "Repair",
+  "instructions": "A zero numerator over four should give zero, not an error marker.",
+  "path": "debug/71_broken.py",
+  "key": "solutions/71_fixed.py",
+  "result": "0.0",
+  "page": "book/ch10.md | Workshop 71 | PDF page 303"
+ },
+ {
+  "day": 356,
+  "lesson": "Keeping a decision history",
+  "task": "Predict",
+  "instructions": "A database keeps records in named tables. Each row stores one event. A primary key gives it an identity. SQLite runs locally through Python. A placeholder tells the database which part is a value supplied by the program. Keep user text out of the SQL instruction itself.",
+  "path": "examples/72_example.py",
+  "key": "examples/72_example.py",
+  "result": "[(1, 'fix')]",
+  "page": "book/ch10.md | Workshop 72 | PDF page 307"
+ },
+ {
+  "day": 357,
+  "lesson": "Keeping a decision history",
+  "task": "Explain",
+  "instructions": "This practice database lives only until the connection closes. The trailing comma makes a one-element tuple. The commit completes a transaction. The project uses a file so a fresh process can see earlier decisions. Decide what information should ever be stored.",
+  "path": "examples/72_example.py",
+  "key": "examples/72_example.py",
+  "result": "[(1, 'fix')]",
+  "page": "book/ch10.md | Workshop 72 | PDF page 307"
+ },
+ {
+  "day": 358,
+  "lesson": "Keeping a decision history",
+  "task": "Change",
+  "instructions": "Use a label containing an apostrophe. Keep the SQL unchanged.",
+  "path": "examples/72_example.py",
+  "key": "solutions/72_changed.py",
+  "result": "[(1, \"owner's review\")]",
+  "page": "book/ch10.md | Workshop 72 | PDF page 308"
+ },
+ {
+  "day": 359,
+  "lesson": "Keeping a decision history",
+  "task": "Build",
+  "instructions": "In memory, create a queue of states. Insert two waiting rows and one closed row. Count only waiting rows with a parameterized query.",
+  "path": "examples/72_example.py",
+  "key": "solutions/72_answer.py",
+  "result": "2",
+  "page": "book/ch10.md | Workshop 72 | PDF page 308"
+ },
+ {
+  "day": 360,
+  "lesson": "Keeping a decision history",
+  "task": "Repair",
+  "instructions": "Count all waiting entries even if the label repeats.",
+  "path": "debug/72_broken.py",
+  "key": "solutions/72_fixed.py",
+  "result": "2",
+  "page": "book/ch10.md | Workshop 72 | PDF page 308"
+ },
+ {
+  "day": 361,
+  "lesson": "A release is a human decision",
+  "task": "Predict",
+  "instructions": "A review gate is a rule that decides when a proposal may move forward. Give the reviewer the exact version tested, the evidence and any known limits. If the program changes, an old approval should expire. A status field alone cannot prove who approved an action.",
+  "path": "examples/73_example.py",
+  "key": "examples/73_example.py",
+  "result": "False\nFalse\nTrue",
+  "page": "book/ch10.md | Workshop 73 | PDF page 310"
+ },
+ {
+  "day": 362,
+  "lesson": "A release is a human decision",
+  "task": "Explain",
+  "instructions": "The first proposal changed after testing. The second lacks permission. Only the final combination passes. In a shared service you also need an authenticated reviewer, a protected record and a way to undo changes. The local course project records suggestions only.",
+  "path": "examples/73_example.py",
+  "key": "examples/73_example.py",
+  "result": "False\nFalse\nTrue",
+  "page": "book/ch10.md | Workshop 73 | PDF page 310"
+ },
+ {
+  "day": 363,
+  "lesson": "A release is a human decision",
+  "task": "Change",
+  "instructions": "Make all three examples lack approval. Check that none pass.",
+  "path": "examples/73_example.py",
+  "key": "solutions/73_changed.py",
+  "result": "False\nFalse\nFalse",
+  "page": "book/ch10.md | Workshop 73 | PDF page 311"
+ },
+ {
+  "day": 364,
+  "lesson": "A release is a human decision",
+  "task": "Build",
+  "instructions": "A candidate answers 15 of 20 requests and gets 12 right. Report coverage, accuracy among answers and the fraction of all requests answered correctly. Explain the difference to a client.",
+  "path": "examples/73_example.py",
+  "key": "solutions/73_answer.py",
+  "result": "coverage 0.75\non answers 0.8\nall requests 0.6",
+  "page": "book/ch10.md | Workshop 73 | PDF page 311"
+ },
+ {
+  "day": 365,
+  "lesson": "A release is a human decision",
+  "task": "Repair",
+  "instructions": "Tests and approval must apply to the same version.",
+  "path": "debug/73_broken.py",
+  "key": "solutions/73_fixed.py",
+  "result": "False",
+  "page": "book/ch10.md | Workshop 73 | PDF page 311"
+ }
+]

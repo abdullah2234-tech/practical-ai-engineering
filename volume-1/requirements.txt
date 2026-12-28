@@ -1,0 +1,4 @@
+# Versions used for the recorded CPU runs with Python 3.12.
+# See SETUP.md for the separate CPU wheel installation.
+numpy==2.3.5
+torch==2.16.0

@@ -1,0 +1,91 @@
+Day,Assignment,File,Check
+1,Workshop 01 - A program you can read,examples/01_example.py,python verify.py --unit 1
+2,Workshop 02 - Variables give values names,examples/02_example.py,python verify.py --unit 2
+3,"Workshop 03 - Text, numbers and truth",examples/03_example.py,python verify.py --unit 3
+4,Workshop 04 - Reading a reply,examples/04_example.py,python verify.py --unit 4
+5,Workshop 05 - Division and the last batch,examples/05_example.py,python verify.py --unit 5
+6,Workshop 06 - Strings have positions,examples/06_example.py,python verify.py --unit 6
+7,Workshop 07 - Choosing a route,examples/07_example.py,python verify.py --unit 7
+8,Workshop 08 - Repeating a calculation,examples/08_example.py,python verify.py --unit 8
+9,Workshop 09 - Stopping a loop,examples/09_example.py,python verify.py --unit 9
+10,Project 1,book/ch01.md,Run the chapter project and add one new test
+11,Workshop 10 - Lists hold a queue,examples/10_example.py,python verify.py --unit 10
+12,Workshop 11 - Copies and fixed records,examples/11_example.py,python verify.py --unit 11
+13,Workshop 12 - Counting with a dictionary,examples/12_example.py,python verify.py --unit 12
+14,Workshop 13 - Sets and duplicate records,examples/13_example.py,python verify.py --unit 13
+15,Workshop 14 - Functions with a contract,examples/14_example.py,python verify.py --unit 14
+16,Workshop 15 - Recovering from bad input,examples/15_example.py,python verify.py --unit 15
+17,Workshop 16 - Text files that survive a restart,examples/16_example.py,python verify.py --unit 16
+18,Workshop 17 - Tables and quoted commas,examples/17_example.py,python verify.py --unit 17
+19,Workshop 18 - JSON and a saved setting,examples/18_example.py,python verify.py --unit 18
+20,Project 2,book/ch02.md,Run the chapter project and add one new test
+21,Workshop 19 - Comprehensions and filters,examples/19_example.py,python verify.py --unit 19
+22,Workshop 20 - Matching rows with labels,examples/20_example.py,python verify.py --unit 20
+23,Workshop 21 - Modules and reusable tools,examples/21_example.py,python verify.py --unit 21
+24,Workshop 22 - Objects that keep state,examples/22_example.py,python verify.py --unit 22
+25,Workshop 23 - Generators for large files,examples/23_example.py,python verify.py --unit 23
+26,Workshop 24 - Tests that name a failure,examples/24_example.py,python verify.py --unit 24
+27,Workshop 25 - Sorting and reproducible samples,examples/25_example.py,python verify.py --unit 25
+28,Project 3,book/ch03.md,Run the chapter project and add one new test
+29,Workshop 26 - A vector is an ordered measurement,examples/26_example.py,python verify.py --unit 26
+30,Workshop 27 - Matrices turn rows into scores,examples/27_example.py,python verify.py --unit 27
+31,Workshop 28 - Averages and spread,examples/28_example.py,python verify.py --unit 28
+32,Workshop 29 - Conditional probability,examples/29_example.py,python verify.py --unit 29
+33,Workshop 30 - Scores become probabilities,examples/30_example.py,python verify.py --unit 30
+34,Workshop 31 - Slope and the direction of change,examples/31_example.py,python verify.py --unit 31
+35,Workshop 32 - The chain rule by hand,examples/32_example.py,python verify.py --unit 32
+36,Project 4,book/ch04.md,Run the chapter project and add one new test
+37,Workshop 33 - A fair first comparison,examples/33_example.py,python verify.py --unit 33
+38,Workshop 34 - Fitting a straight line,examples/34_example.py,python verify.py --unit 34
+39,Workshop 35 - Turning a score into a decision,examples/35_example.py,python verify.py --unit 35
+40,Workshop 36 - Nearest examples,examples/36_example.py,python verify.py --unit 36
+41,Workshop 37 - How a tree makes one split,examples/37_example.py,python verify.py --unit 37
+42,"Workshop 38 - Precision, recall and missed cases",examples/38_example.py,python verify.py --unit 38
+43,Workshop 39 - Finding groups without labels,examples/39_example.py,python verify.py --unit 39
+44,Workshop 40 - Choosing a model without peeking,examples/40_example.py,python verify.py --unit 40
+45,Project 5,book/ch05.md,Run the chapter project and add one new test
+46,Workshop 41 - Tensors and dimensions,examples/41_example.py,python verify.py --unit 41
+47,Workshop 42 - A neuron and its switch,examples/42_example.py,python verify.py --unit 42
+48,Workshop 43 - Automatic differentiation,examples/43_example.py,python verify.py --unit 43
+49,Workshop 44 - The smallest training loop,examples/44_example.py,python verify.py --unit 44
+50,Workshop 45 - Hidden layers and an exclusive choice,examples/45_example.py,python verify.py --unit 45
+51,Workshop 46 - Batches and class loss,examples/46_example.py,python verify.py --unit 46
+52,Workshop 47 - Training mode and evaluation mode,examples/47_example.py,python verify.py --unit 47
+53,Project 6,book/ch06.md,Run the chapter project and add one new test
+54,Workshop 48 - What is a token?,examples/48_example.py,python verify.py --unit 48
+55,Workshop 49 - A vocabulary built on training data,examples/49_example.py,python verify.py --unit 49
+56,Workshop 50 - Joining frequent neighbors,examples/50_example.py,python verify.py --unit 50
+57,Workshop 51 - Predicting the next symbol,examples/51_example.py,python verify.py --unit 51
+58,Workshop 52 - Windows and prediction targets,examples/52_example.py,python verify.py --unit 52
+59,Workshop 53 - Embedding tables,examples/53_example.py,python verify.py --unit 53
+60,Workshop 54 - Memory across positions,examples/54_example.py,python verify.py --unit 54
+61,Project 7,book/ch07.md,Run the chapter project and add one new test
+62,Workshop 55 - Positions change a token,examples/55_example.py,python verify.py --unit 55
+63,"Workshop 56 - Queries, keys and values",examples/56_example.py,python verify.py --unit 56
+64,Workshop 57 - Hiding future answers,examples/57_example.py,python verify.py --unit 57
+65,Workshop 58 - Splitting attention into heads,examples/58_example.py,python verify.py --unit 58
+66,Workshop 59 - Residual paths and normalization,examples/59_example.py,python verify.py --unit 59
+67,Workshop 60 - From a window to one loss,examples/60_example.py,python verify.py --unit 60
+68,Workshop 61 - Choosing the next token,examples/61_example.py,python verify.py --unit 61
+69,Project 8,book/ch08.md,Run the chapter project and add one new test
+70,Workshop 62 - A clean corpus before a large run,examples/62_example.py,python verify.py --unit 62
+71,Workshop 63 - Counting a model before allocation,examples/63_example.py,python verify.py --unit 63
+72,Workshop 64 - One optimizer update,examples/64_example.py,python verify.py --unit 64
+73,"Workshop 65 - Step size, warmup and clipping",examples/65_example.py,python verify.py --unit 65
+74,Workshop 66 - Saving progress without losing the best,examples/66_example.py,python verify.py --unit 66
+75,Workshop 67 - Comparing language models,examples/67_example.py,python verify.py --unit 67
+76,Workshop 68 - A budget before a long run,examples/68_example.py,python verify.py --unit 68
+77,Project 9,book/ch09.md,Run the chapter project and add one new test
+78,Workshop 69 - From a prediction to a proposal,examples/69_example.py,python verify.py --unit 69
+79,Workshop 70 - Looking up a local policy,examples/70_example.py,python verify.py --unit 70
+80,Workshop 71 - Selecting a reviewed tool,examples/71_example.py,python verify.py --unit 71
+81,Workshop 72 - Keeping a decision history,examples/72_example.py,python verify.py --unit 72
+82,Workshop 73 - A release is a human decision,examples/73_example.py,python verify.py --unit 73
+83,Project 10,book/ch10.md,Run the chapter project and add one new test
+84,Define your problem,book/start.md,Record evidence in your journal
+85,Measure the baseline,book/start.md,Record evidence in your journal
+86,Train a classifier,book/start.md,Record evidence in your journal
+87,Inspect predictions,book/start.md,Record evidence in your journal
+88,Change one setting,book/start.md,Record evidence in your journal
+89,Freeze and evaluate,book/start.md,Record evidence in your journal
+90,Demonstrate your work,book/start.md,Record evidence in your journal
