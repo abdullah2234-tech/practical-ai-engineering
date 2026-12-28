@@ -1,0 +1,72 @@
+name: Windows CPU
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/windows.yml"
+      - "volume-*/**/*.py"
+      - "volume-*/**/*.json"
+      - "volume-*/**/*.tsv"
+      - "volume-*/**/*.csv"
+      - "volume-*/requirements.txt"
+
+permissions:
+  contents: read
+
+jobs:
+  course:
+    name: Volume ${{ matrix.volume }} on Windows
+    runs-on: windows-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        volume: [1, 2]
+    defaults:
+      run:
+        working-directory: volume-${{ matrix.volume }}
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Identify the Windows runner
+        run: python -c "import sys, platform; print(platform.platform(), sys.version); assert sys.platform == 'win32'"
+      - name: Install NumPy
+        if: matrix.volume == 1
+        run: python -m pip install numpy==2.3.5
+      - name: Install PyTorch for CPU
+        if: matrix.volume == 1
+        run: python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Record package versions
+        run: python -m pip list
+      - name: Project tests
+        run: python -m unittest discover -s tests -v
+      - name: Check workshop outputs and solutions
+        run: python verify.py
+      - name: Start the first lesson
+        if: matrix.volume == 1
+        run: python day.py 1 --run
+      - name: Prepare the training data
+        if: matrix.volume == 1
+        working-directory: volume-1/projects
+        run: python prepare.py data
+      - name: Train a small model and save its checkpoint
+        if: matrix.volume == 1
+        working-directory: volume-1/projects
+        run: python train.py data runs/check --steps 5 --plan 10 --checks 2
+      - name: Resume training from the checkpoint
+        if: matrix.volume == 1
+        working-directory: volume-1/projects
+        run: python train.py data runs/check --steps 5 --plan 10 --checks 2 --resume
+      - name: Check the coding agent repair
+        if: matrix.volume == 2
+        run: python studio.py run briefs/counter.json
+      - name: Confirm the repaired function
+        if: matrix.volume == 2
+        run: python -c "import runpy; f = runpy.run_path('work/drafts/1/task_net_units.py')['solve']; assert f([-2, 3, 4]) == 7; print('Repair verified')"
