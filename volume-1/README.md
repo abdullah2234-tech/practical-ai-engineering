@@ -77,4 +77,4 @@ Copyright © 2026 Muhammad Abdullah Khan. Developed with assistance from ChatGPT
 - The [original code, tests and programming fixtures](LICENSE-CODE.txt) use MIT.
 - See [publication checks](PUBLICATION.md) before sharing a modified copy.
 
-GPU execution has not been tested. The recorded runs used Linux CPU. Windows and macOS commands are included for readers but were not tested on those operating systems.
+[Windows CPU checks](https://github.com/abdullah2234-tech/practical-ai-engineering/actions/runs/52253361882) passed for both volumes with Python 3.12. The workflow runs the examples and tests, resumes a short training run and checks the repaired function. The original book measurements used Linux CPU. GPU and macOS runs remain untested.
