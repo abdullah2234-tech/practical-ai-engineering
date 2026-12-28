@@ -2,19 +2,23 @@
 
 <p align="center">
   <a href="volume-1/book/start.md"><strong>Start reading</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/abdullah2234-tech/practical-ai-engineering/releases/tag/v1.0.0"><strong>Download both volumes</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/abdullah2234-tech/practical-ai-engineering/releases/latest"><strong>Download both volumes</strong></a> &nbsp; · &nbsp;
   <a href="#try-a-five-minute-experiment"><strong>Try a lab</strong></a> &nbsp; · &nbsp;
   <a href="CONTRIBUTING.md"><strong>Contribute</strong></a>
 </p>
 
-## What can you build without an AI API?
+**How the agent works** · Volume II searches combinations of **24 reviewed Python operations**. It uses **no LLM**. A small word model ranks the candidates. A failed review adds a test case to the current search without retraining the model. The Transformer you train in Volume I is a separate project.
 
-Start with a Python script that sorts help requests. Train a small Transformer from random weights. Then give a local coding agent an order, watch its first attempt fail and inspect the change that fixes it.
+[![Replay of three Python candidates on the same input. The first returns 5, the second returns 3 and filtering positive numbers before summing returns 7.](assets/agent-repair.gif)](#try-a-five-minute-experiment)
+
+*The same input, three programs.* This replay runs each candidate on `[-2, 3, 4]` for comparison. In the actual search, the second candidate already fails an earlier example. [Run the experiment](#try-a-five-minute-experiment).
+
+## Choose your volume
 
 | Choose a starting point | Read online | Take it offline |
 | --- | --- | --- |
-| **I · From Python to Language Models**<br>Beginner · 350 pages · 73 workshops | [First lesson](volume-1/book/ch01.md) · [All chapters](volume-1/README.md) | [PDF](volume-1/Practical-AI-Engineering.pdf) · [Complete kit](https://github.com/abdullah2234-tech/practical-ai-engineering/releases/download/v1.0.0/Practical-AI-Engineering-Vol-I.zip) |
-| **II · Building Autonomous Agents**<br>Python basics · 151 pages · 30 workshops | [First order](volume-2/book/ch01.md) · [All chapters](volume-2/README.md) | [PDF](volume-2/Practical-AI-Engineering-Vol-II.pdf) · [Complete kit](https://github.com/abdullah2234-tech/practical-ai-engineering/releases/download/v1.0.0/Practical-AI-Engineering-Vol-II.zip) |
+| **I · From Python to Language Models**<br>Beginner · 350 pages · 73 workshops | [First lesson](volume-1/book/ch01.md) · [All chapters](volume-1/README.md) | [PDF](volume-1/Practical-AI-Engineering.pdf) · [Complete kit](https://github.com/abdullah2234-tech/practical-ai-engineering/releases/latest/download/Practical-AI-Engineering-Vol-I.zip) |
+| **II · Building Autonomous Agents**<br>Python basics · 151 pages · 30 workshops | [First order](volume-2/book/ch01.md) · [All chapters](volume-2/README.md) | [PDF](volume-2/Practical-AI-Engineering-Vol-II.pdf) · [Complete kit](https://github.com/abdullah2234-tech/practical-ai-engineering/releases/latest/download/Practical-AI-Engineering-Vol-II.zip) |
 
 Each kit includes the book, editable chapters, exercises, solutions, tests and study plans. Extract the two kits in separate folders. The first labs run with Python 3.12 alone. Install NumPy and PyTorch for the later lessons in Volume I.
 
@@ -59,7 +63,7 @@ Follow the decision through the [word model](volume-2/learner.py), [developer](v
 - **Language model** · The small desk model completed 47 of 48 synthetic requests exactly. The [experiment log](volume-1/RESULTS.md) also shows the missed example. The largest configuration ran for one update to check execution.
 - **Agent team** · On [six classroom orders](volume-2/records/measured.csv), learned ranking checked 365 candidates compared with 877 in plain order. Both completed three orders. The other three stayed on hold.
 
-The reference runs used Linux, Python 3.12 and CPU. GPU, Windows and macOS execution remain untested. You can reproduce the checks in each volume using `python verify.py` and `python -m unittest discover -s tests`.
+[Windows Server 2025 CPU tests](https://github.com/abdullah2234-tech/practical-ai-engineering/actions/runs/52253361882) passed on Python 3.12.10. The run checked both volumes, including a short training restart and the repaired function. The original measurements used Linux CPU. Windows 10 and 11 desktops, GPU and macOS remain untested. You can reproduce the checks in each volume using `python verify.py` and `python -m unittest discover -s tests`.
 
 ## About this project
 
