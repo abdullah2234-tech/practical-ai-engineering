@@ -1,0 +1,39 @@
+test_auto (test_office.TestOffice.test_auto) ... ok
+test_blocked (test_office.TestOffice.test_blocked) ... ok
+test_dedup (test_office.TestOffice.test_dedup) ... ok
+test_double_crash (test_office.TestOffice.test_double_crash) ... ok
+test_manual (test_office.TestOffice.test_manual) ... ok
+test_publish (test_office.TestOffice.test_publish) ... ok
+test_reclaim (test_office.TestOffice.test_reclaim) ... ok
+test_refusal (test_office.TestOffice.test_refusal) ... ok
+test_audit (test_studio.TestStudio.test_audit) ... ok
+test_case_type (test_studio.TestStudio.test_case_type) ... ok
+test_cycle (test_studio.TestStudio.test_cycle) ... ok
+test_developer (test_studio.TestStudio.test_developer) ... ok
+test_duplicate (test_studio.TestStudio.test_duplicate) ... ok
+test_extra (test_studio.TestStudio.test_extra) ... ok
+test_integrated (test_studio.TestStudio.test_integrated) ... ok
+test_missing (test_studio.TestStudio.test_missing) ... ok
+test_name (test_studio.TestStudio.test_name) ... ok
+test_outside (test_studio.TestStudio.test_outside) ... ok
+test_package (test_studio.TestStudio.test_package) ... ok
+test_queue (test_studio.TestStudio.test_queue) ... ok
+test_ranker_learns (test_studio.TestStudio.test_ranker_learns) ... ok
+test_rejection (test_studio.TestStudio.test_rejection) ... ok
+test_repair_limit (test_studio.TestStudio.test_repair_limit) ... ok
+test_repeat (test_studio.TestStudio.test_repeat) ... ok
+test_revision (test_studio.TestStudio.test_revision) ... ok
+test_small_budget (test_studio.TestStudio.test_small_budget) ... ok
+test_source_closed (test_studio.TestStudio.test_source_closed) ... ok
+test_tamper (test_studio.TestStudio.test_tamper) ... ok
+test_untrusted_data (test_studio.TestStudio.test_untrusted_data) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 2.194s
+
+OK
+Ticket 1 run 1 released
+Ticket 1 run 1 released
+Ticket 2 run 2 hold
+Ticket 1 run 1 ready
+Ticket 1 run 1 rejected

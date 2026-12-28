@@ -1,0 +1,13 @@
+project,learned,state,candidates,passed,jobs,revisions
+audit,0,hold,2,0,1,0
+audit,1,hold,1,0,1,0
+catalog,0,ready,29,2,2,0
+catalog,1,ready,9,2,2,0
+counter,0,ready,17,1,1,1
+counter,1,ready,3,1,1,1
+outside,0,hold,155,0,2,0
+outside,1,hold,155,0,2,0
+studio,0,ready,616,3,3,3
+studio,1,ready,184,3,3,3
+tickets,0,hold,58,1,2,1
+tickets,1,hold,13,1,2,0

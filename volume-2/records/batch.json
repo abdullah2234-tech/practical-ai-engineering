@@ -1,0 +1,68 @@
+[
+  {
+    "ticket": 1,
+    "run": 1,
+    "project": "audit",
+    "attempts": 1,
+    "queue": "hold",
+    "current": "hold",
+    "note": "",
+    "candidates": 1,
+    "demo_margin": -1
+  },
+  {
+    "ticket": 2,
+    "run": 2,
+    "project": "catalog",
+    "attempts": 1,
+    "queue": "released",
+    "current": "released",
+    "note": "",
+    "candidates": 9,
+    "demo_margin": 991
+  },
+  {
+    "ticket": 3,
+    "run": 3,
+    "project": "counter",
+    "attempts": 1,
+    "queue": "released",
+    "current": "released",
+    "note": "",
+    "candidates": 3,
+    "demo_margin": 997
+  },
+  {
+    "ticket": 4,
+    "run": 4,
+    "project": "outside",
+    "attempts": 1,
+    "queue": "hold",
+    "current": "hold",
+    "note": "",
+    "candidates": 155,
+    "demo_margin": -155
+  },
+  {
+    "ticket": 5,
+    "run": 5,
+    "project": "studio",
+    "attempts": 1,
+    "queue": "released",
+    "current": "released",
+    "note": "",
+    "candidates": 184,
+    "demo_margin": 816
+  },
+  {
+    "ticket": 6,
+    "run": 6,
+    "project": "tickets",
+    "attempts": 1,
+    "queue": "hold",
+    "current": "hold",
+    "note": "",
+    "candidates": 13,
+    "demo_margin": -13
+  }
+]
