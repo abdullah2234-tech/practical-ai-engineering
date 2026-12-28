@@ -61,10 +61,15 @@ class TestCourse(unittest.TestCase):
                 (src / part).mkdir()
                 (src / part / 'x.txt').write_text(part * 40)
             prepare(src / 'out', src)
-            arr = stream(src / 'out', 'dev', 32)
             net = Decoder('check')
             net.out.weight.data.zero_()
-            self.assertAlmostEqual(evaluate(net, arr, 'cpu'), math.log(256), places=5)
+            # Release the memory map before Windows removes the temporary directory.
+            arr = stream(src / 'out', 'dev', 32)
+            try:
+                loss = evaluate(net, arr, 'cpu')
+            finally:
+                del arr
+            self.assertAlmostEqual(loss, math.log(256), places=5)
     def test_catalog(self):
         c = Catalog()
         c.add('a', 'build')
