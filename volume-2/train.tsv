@@ -1,0 +1,48 @@
+trim	remove whitespace from both ends
+trim	trim outer spaces
+lower	make letters lower case
+lower	lowercase this text
+upper	uppercase all letters
+upper	capitalize in upper case
+spaces	collapse repeated spaces and trim
+spaces	normalize whitespace between words
+dash	replace spaces with a dash
+dash	join using hyphens
+letters	keep letters only
+letters	discard punctuation and numbers
+digits	keep digits only
+digits	extract phone digits
+reverse	reverse the characters
+reverse	read text backwards
+length	count characters including spaces
+length	length of the string
+words	count the words
+words	number of words
+positive	keep positive values
+positive	remove zero and negative items
+even	keep even numbers
+even	even items only
+odd	keep odd numbers
+odd	odd items only
+unique	remove duplicates
+unique	unique entries in original order
+sort	sort in ascending order
+sort	smallest first
+descending	sort in descending order
+descending	largest first
+magnitudes	absolute values of all list items
+magnitudes	convert to magnitudes
+total	sum all items
+total	total of the values
+count	count entries
+count	list length
+double	double the result
+double	multiply by two
+square	square the value
+square	multiply by itself
+absolute	absolute value
+absolute	positive magnitude
+next	add one
+next	increase by one
+previous	subtract one
+previous	decrease by one
