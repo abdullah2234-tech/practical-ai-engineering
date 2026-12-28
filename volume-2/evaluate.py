@@ -19,6 +19,8 @@ def compare():
 
 if __name__=='__main__':
     result = list(compare())
-    writer = csv.DictWriter(sys.stdout,fieldnames=list(result[0]))
+    # Let the text stream translate a single newline on Windows.
+    writer = csv.DictWriter(sys.stdout, fieldnames=list(result[0]),
+                            lineterminator="\n")
     writer.writeheader()
     writer.writerows(result)
