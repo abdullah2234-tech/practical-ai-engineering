@@ -1,0 +1,21 @@
+id,text,label
+01,fix chart,fix
+02,repair chart,fix
+03,chart is broken,fix
+04,menu error,fix
+05,fix form error,fix
+06,broken button,fix
+07,add chart,build
+08,build a form,build
+09,create menu,build
+10,new screen,build
+11,add button,build
+12,new form,build
+13,test chart,test
+14,check form,test
+15,test screen,test
+16,review menu,test
+17,"check button, please",test
+18,review screen,test
+19,,fix
+20,check form,test
