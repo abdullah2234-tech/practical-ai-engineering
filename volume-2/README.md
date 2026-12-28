@@ -4,6 +4,8 @@
 
 Muhammad Abdullah Khan · English edition · 151 pages · 30 workshops
 
+**The agent searches combinations of 24 reviewed Python operations. It uses no LLM.** A failed review adds a test case to the current search. The word model stays fixed.
+
 For readers comfortable with Python functions, lists and dictionaries. Build a local software studio that writes short Python functions, inspects test failures, revises proposals and produces verified ZIPs. Volume I is optional. The training file is included. No web service, GPU, API key, package download or pretrained weights are required after installing Python 3.12.
 
 [Full PDF](Practical-AI-Engineering-Vol-II.pdf) · [Output preview and preface](book/start.md) · [Setup](SETUP.md) · [365 sessions](journal.csv) · [90-day route](fast-track.csv)
@@ -72,4 +74,4 @@ The Linux CPU run on Python 3.12.16 checked 30 examples and 30 answers, 29 tests
 - The [original code, tests and programming fixtures](LICENSE-CODE.txt) use MIT.
 - See [publication checks](PUBLICATION.md) before sharing a modified copy.
 
-GPU execution has not been tested. The recorded runs used Linux CPU. Windows and macOS commands are included for readers but were not tested on those operating systems.
+[Windows CPU checks](https://github.com/abdullah2234-tech/practical-ai-engineering/actions/runs/52253361882) passed for both volumes with Python 3.12. The workflow runs the examples and tests, resumes a short training run and checks the repaired function. The original book measurements used Linux CPU. GPU and macOS runs remain untested.
