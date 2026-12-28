@@ -1,0 +1,55 @@
+{
+  "project": "tickets",
+  "jobs": [
+    {
+      "name": "caps",
+      "request": "trim and uppercase",
+      "input": "text",
+      "output": "text",
+      "needs": [],
+      "examples": [
+        [
+          " hello ",
+          "HELLO"
+        ]
+      ],
+      "review": [
+        [
+          " red box ",
+          "RED BOX"
+        ]
+      ],
+      "audit": [
+        [
+          "A  b",
+          "A  B"
+        ]
+      ]
+    },
+    {
+      "name": "words",
+      "request": "count words",
+      "input": "text",
+      "output": "number",
+      "needs": [],
+      "examples": [
+        [
+          "a b",
+          2
+        ]
+      ],
+      "review": [
+        [
+          "  A ",
+          1
+        ]
+      ],
+      "audit": [
+        [
+          " ",
+          0
+        ]
+      ]
+    }
+  ]
+}

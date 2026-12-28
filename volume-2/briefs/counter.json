@@ -1,0 +1,58 @@
+{
+  "project": "counter",
+  "jobs": [
+    {
+      "name": "net_units",
+      "request": "sum positive values",
+      "input": "numbers",
+      "output": "number",
+      "needs": [],
+      "examples": [
+        [
+          [
+            2,
+            3
+          ],
+          5
+        ],
+        [
+          [
+            4
+          ],
+          4
+        ]
+      ],
+      "review": [
+        [
+          [
+            -2,
+            3,
+            4
+          ],
+          7
+        ],
+        [
+          [],
+          0
+        ]
+      ],
+      "audit": [
+        [
+          [
+            0,
+            -5
+          ],
+          0
+        ],
+        [
+          [
+            3,
+            3,
+            -1
+          ],
+          6
+        ]
+      ]
+    }
+  ]
+}

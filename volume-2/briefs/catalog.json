@@ -1,0 +1,59 @@
+{
+  "project": "catalog",
+  "jobs": [
+    {
+      "name": "digits",
+      "request": "extract digits",
+      "input": "text",
+      "output": "text",
+      "needs": [],
+      "examples": [
+        [
+          "A12",
+          "12"
+        ]
+      ],
+      "review": [
+        [
+          "A-5-B-3",
+          "53"
+        ]
+      ],
+      "audit": [
+        [
+          "none",
+          ""
+        ]
+      ]
+    },
+    {
+      "name": "double_square",
+      "request": "double the square",
+      "input": "number",
+      "output": "number",
+      "needs": [],
+      "examples": [
+        [
+          2,
+          8
+        ],
+        [
+          -3,
+          18
+        ]
+      ],
+      "review": [
+        [
+          0,
+          0
+        ]
+      ],
+      "audit": [
+        [
+          7,
+          98
+        ]
+      ]
+    }
+  ]
+}

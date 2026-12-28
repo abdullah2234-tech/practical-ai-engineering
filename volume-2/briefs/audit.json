@@ -1,0 +1,39 @@
+{
+  "project": "audit",
+  "jobs": [
+    {
+      "name": "total_cost",
+      "request": "total values",
+      "input": "numbers",
+      "output": "number",
+      "needs": [],
+      "examples": [
+        [
+          [
+            1,
+            2
+          ],
+          3
+        ]
+      ],
+      "review": [
+        [
+          [
+            4,
+            5
+          ],
+          9
+        ]
+      ],
+      "audit": [
+        [
+          [
+            -2,
+            4
+          ],
+          4
+        ]
+      ]
+    }
+  ]
+}

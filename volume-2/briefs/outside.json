@@ -1,0 +1,89 @@
+{
+  "project": "outside",
+  "jobs": [
+    {
+      "name": "triple",
+      "request": "triple any integer",
+      "input": "number",
+      "output": "number",
+      "needs": [],
+      "examples": [
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "review": [
+        [
+          0,
+          0
+        ]
+      ],
+      "audit": [
+        [
+          10,
+          30
+        ]
+      ]
+    },
+    {
+      "name": "net_units",
+      "request": "sum positive values",
+      "input": "numbers",
+      "output": "number",
+      "needs": [
+        "triple"
+      ],
+      "examples": [
+        [
+          [
+            2,
+            3
+          ],
+          5
+        ],
+        [
+          [
+            4
+          ],
+          4
+        ]
+      ],
+      "review": [
+        [
+          [
+            -2,
+            3,
+            4
+          ],
+          7
+        ],
+        [
+          [],
+          0
+        ]
+      ],
+      "audit": [
+        [
+          [
+            0,
+            -5
+          ],
+          0
+        ],
+        [
+          [
+            3,
+            3,
+            -1
+          ],
+          6
+        ]
+      ]
+    }
+  ]
+}
